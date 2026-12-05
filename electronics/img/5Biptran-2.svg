@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 220 120" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<clipPath id="ArtboardFrame">
+<rect height="120" width="220" x="0" y="0"/>
+</clipPath>
+<g clip-path="url(#ArtboardFrame)" id="Layer-1" vectornator:layerName="Layer 1">
+<path d="M20 55L20 115" fill="none" opacity="1" stroke="#a3a3a3" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 6"/>
+<path d="M30 55L30 65L35 75L35 115" fill="none" opacity="1" stroke="#a3a3a3" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 7"/>
+<path d="M10 55L10 65L5 75L5 115" fill="none" opacity="1" stroke="#a3a3a3" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 8"/>
+<path d="M-1.42109e-14 10.2809C-1.42109e-14 7.36434 2.36434 5 5.2809 5L34.7191 5C37.6357 5 40 7.36434 40 10.2809L40 49.7191C40 52.6357 37.6357 55 34.7191 55L5.2809 55C2.36434 55-1.42109e-14 52.6357-1.42109e-14 49.7191L-1.42109e-14 10.2809Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 1"/>
+<path d="M105 55L105 115" fill="none" opacity="1" stroke="#a3a3a3" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 9"/>
+<path d="M120 55L120 115" fill="none" opacity="1" stroke="#a3a3a3" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 10"/>
+<path d="M90 55L90 115" fill="none" opacity="1" stroke="#a3a3a3" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 11"/>
+<path d="M115 55L125 55L125 65L115 65L115 55Z" fill="#a3a3a3" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 3"/>
+<path d="M85 55L95 55L95 65L85 65L85 55Z" fill="#a3a3a3" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 4"/>
+<path d="M100 55L110 55L110 65L100 65L100 55Z" fill="#a3a3a3" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 5"/>
+<path d="M170 75L180 75L180 85L170 85L170 75Z" fill="#a3a3a3" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 7"/>
+<path d="M210 60L220 60L220 70L210 70L210 60Z" fill="#a3a3a3" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 8"/>
+<path d="M210 90L220 90L220 100L210 100L210 90Z" fill="#a3a3a3" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 9"/>
+<path d="M80 2.80167C80 1.25435 81.2544 0 82.8017 0L127.198 1.77636e-14C128.746 1.77636e-14 130 1.25435 130 2.80167L130 57.1983C130 58.7456 128.746 60 127.198 60L82.8017 60C81.2544 60 80 58.7456 80 57.1983L80 2.80167Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 2"/>
+<path d="M180 53.3734C180 51.5103 181.51 50 183.373 50L206.627 50C208.49 50 210 51.5103 210 53.3734L210 106.627C210 108.49 208.49 110 206.627 110L183.373 110C181.51 110 180 108.49 180 106.627L180 53.3734Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 6"/>
+</g>
+</svg>
