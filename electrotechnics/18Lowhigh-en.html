@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Low-Pass and High-Pass filters - Electrotechnics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+
+    <style>
+      .plus-1-2,
+      .plus-2-2 {
+        display: none;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Low-Pass and High-Pass filters</h1>
+    <div class="learning-content">
+      <h2>Passive filters</h2>
+      <p>
+        Passive filters do not require an external energy source to operate. Such simple filters consist of resistors and capacitors or coils. The latter two components are
+        suitable because their resistance varies with frequency, behaving very differently at low and high frequencies.
+      </p>
+      <h2>Low-Pass filter (LPF)</h2>
+      <p>
+        As the name suggests, it passes the low frequencies and blocks the higher frequencies. The cut-off frequency is the point at which the output (gain) starts to
+        decrease, specifically where the power ratio is halved (-3 dB).
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin-top: 2rem; margin-bottom: 2rem">
+        <button onclick="showSin1()">?</button>
+        <svg viewBox="0 0 45 30" class="flex-mright" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="30" class="image-light" href="/electrotech/img/18Lowhigh-1-en.svg" />
+          <image x="0" y="0" width="45" height="30" class="image-dark" href="/electrotech/img/18Lowhigh-1-en-dark.svg" />
+          <image x="0" y="0" width="45" height="30" class="plus-1-1" href="/electrotech/img/18Lowhigh-1-plus-1.svg" />
+          <image x="0" y="0" width="45" height="30" class="plus-1-2" href="/electrotech/img/18Lowhigh-1-plus-2.svg" />
+        </svg>
+        <svg viewBox="0 0 45 31" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="31" class="image-light" href="/electrotech/img/18Lowhigh-2-en.svg" />
+          <image x="0" y="0" width="45" height="31" class="image-dark" href="/electrotech/img/18Lowhigh-2-en-dark.svg" />
+        </svg>
+      </div>
+      <p>
+        A low-pass filter can be easily built from a resistor and a capacitor. Based on the principle of voltage dviders, the two components are connected in series. The
+        output signal of the filter is the voltage across the capacitor, and because a capacitor behaves like a small resistor at high frequency, the output voltage will be
+        low.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin-top: 2rem; margin-bottom: 2rem">
+        <svg viewBox="0 0 36 18" class="flex-mright" style="max-width: 360px">
+          <image x="0" y="0" width="36" height="18" class="image-light" href="/electrotech/img/18Lowhigh-3-en.svg" />
+          <image x="0" y="0" width="36" height="18" class="image-dark" href="/electrotech/img/18Lowhigh-3-en-dark.svg" />
+        </svg>
+        <p class="expression">$ f_c = \dfrac{1}{2 \pi ⋅ R ⋅ C } $</p>
+      </div>
+
+      <h3>Bode plot:</h3>
+      <svg viewBox="0 0 45 42" style="max-width: 300px">
+        <image x="0" y="0" width="45" height="42" class="image-light" href="/electrotech/img/18Lowhigh-4-en.svg" />
+        <image x="0" y="0" width="45" height="42" class="image-dark" href="/electrotech/img/18Lowhigh-4-en-dark.svg" />
+      </svg>
+      <h3>RL low-pass filter:</h3>
+      <p>
+        Coils can also be used to form a low-pass filter, but here they are connected in the opposite order, with the resistor voltage as output. At high frequencies, the coil
+        is a large resistor causing a low output voltage.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin-top: 2rem; margin-bottom: 2rem">
+        <svg viewBox="0 0 36 18" class="flex-mright" style="max-width: 360px">
+          <image x="0" y="0" width="36" height="18" class="image-light" href="/electrotech/img/18Lowhigh-5-en.svg" />
+          <image x="0" y="0" width="36" height="18" class="image-dark" href="/electrotech/img/18Lowhigh-5-en-dark.svg" />
+        </svg>
+        <p class="expression">$ f_c = \dfrac{R}{2 \pi ⋅ L} $</p>
+      </div>
+      <h2>High-Pass filter (HPF)</h2>
+      <p>
+        If frequencies below the cut-off frequency need to be blocked, a high-pass filter is needed. In both low-pass and high-pass filters, the filtering of frequencies is
+        gradual, with a 20 dB reduction in signal strength per decade starting from the cut-off frequency, so it is obviously not instantaneous.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin-top: 2rem; margin-bottom: 2rem">
+        <button onclick="showSin2()">?</button>
+        <svg viewBox="0 0 45 30" class="flex-mright" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="30" class="image-light" href="/electrotech/img/18Lowhigh-1-en.svg" />
+          <image x="0" y="0" width="45" height="30" class="image-dark" href="/electrotech/img/18Lowhigh-1-en-dark.svg" />
+          <image x="0" y="0" width="45" height="30" class="plus-2-1" href="/electrotech/img/18Lowhigh-1-plus-1.svg" />
+          <image x="0" y="0" width="45" height="30" class="plus-2-2" href="/electrotech/img/18Lowhigh-1-plus-3.svg" />
+        </svg>
+        <svg viewBox="0 0 45 31" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="31" class="image-light" href="/electrotech/img/18Lowhigh-6-en.svg" />
+          <image x="0" y="0" width="45" height="31" class="image-dark" href="/electrotech/img/18Lowhigh-6-en-dark.svg" />
+        </svg>
+      </div>
+      <p>
+        A resistor and a capacitor (RC) can be used to build a high-pass filter where the output of the voltage divider is the voltage across the resistor, so at high
+        frequencies the capacitor causes the output voltage to be high.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin-top: 2rem; margin-bottom: 2rem">
+        <svg viewBox="0 0 36 18" class="flex-mright" style="max-width: 360px">
+          <image x="0" y="0" width="36" height="18" class="image-light" href="/electrotech/img/18Lowhigh-7-en.svg" />
+          <image x="0" y="0" width="36" height="18" class="image-dark" href="/electrotech/img/18Lowhigh-7-en-dark.svg" />
+        </svg>
+        <p class="expression">$ f_c = \dfrac{1}{2 \pi ⋅ R ⋅ C } $</p>
+      </div>
+
+      <h3>Bode plot:</h3>
+      <svg viewBox="0 0 45 42" style="max-width: 300px">
+        <image x="0" y="0" width="45" height="42" class="image-light" href="/electrotech/img/18Lowhigh-8-en.svg" />
+        <image x="0" y="0" width="45" height="42" class="image-dark" href="/electrotech/img/18Lowhigh-8-en-dark.svg" />
+      </svg>
+      <h3>RL high-pass filter:</h3>
+      <p>
+        The principle is the same as for all previous RC and RL passive filters. In the voltage divider, there is a coil at the output, across which a low voltage is measured
+        at low frequencies, thereby filtering low frequencies.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin-top: 2rem; margin-bottom: 2rem">
+        <svg viewBox="0 0 36 18" class="flex-mright" style="max-width: 360px">
+          <image x="0" y="0" width="36" height="18" class="image-light" href="/electrotech/img/18Lowhigh-9-en.svg" />
+          <image x="0" y="0" width="36" height="18" class="image-dark" href="/electrotech/img/18Lowhigh-9-en-dark.svg" />
+        </svg>
+        <p class="expression">$ f_c = \dfrac{R}{2 \pi ⋅ L} $</p>
+      </div>
+    </div>
+
+    <script>
+      let p1 = false;
+      let p2 = false;
+      const showSin1 = () => {
+        arr1 = document.querySelectorAll(".plus-1-1");
+        arr2 = document.querySelectorAll(".plus-1-2");
+        arr1.forEach((element) => {
+          element.style.display = p1 ? "block" : "none";
+        });
+        arr2.forEach((element) => {
+          element.style.display = p1 ? "none" : "block";
+        });
+        p1 = !p1;
+      };
+      const showSin2 = () => {
+        arr1 = document.querySelectorAll(".plus-2-1");
+        arr2 = document.querySelectorAll(".plus-2-2");
+        arr1.forEach((element) => {
+          element.style.display = p2 ? "block" : "none";
+        });
+        arr2.forEach((element) => {
+          element.style.display = p2 ? "none" : "block";
+        });
+        p2 = !p2;
+      };
+    </script>
+    <script src="/js/dark.js"></script>
+  </body>
+</html>

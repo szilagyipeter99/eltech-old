@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Passive components - Electrotechnics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+  </head>
+
+  <body>
+    <h1>Passive components</h1>
+    <div class="learning-content">
+      <h2>Resistor</h2>
+      <p>
+        Its task is to oppose the movement of charges. It limits the current in a circuit by converting electricity into heat, essentially wasting energy. Without a resistor,
+        current flows in the conductor like water from a fully open tap, whereas a high resistance acts as a partially open tap. A closed tap would be an infinite resistance.
+      </p>
+      <svg viewBox="0 0 40 6" style="max-width: 400px">
+        <image x="0" y="0" width="40" height="6" href="/electrotech/img/4Passive-1.svg" />
+      </svg>
+      <h3>Symbols:</h3>
+      <div class="flex">
+        <div class="flex" style="align-items: center">
+          <p style="margin-right: 1rem">European (IEC)</p>
+          <svg viewBox="0 0 16 4" style="max-width: 160px; margin-right: 2rem">
+            <image x="0" y="0" width="16" height="4" class="image-light" href="/electrotech/img/4Passive-2.svg" />
+            <image x="0" y="0" width="16" height="4" class="image-dark" href="/electrotech/img/4Passive-2-dark.svg" />
+          </svg>
+        </div>
+        <div class="flex" style="align-items: center">
+          <p style="margin-right: 1rem">American (US)</p>
+          <svg viewBox="0 0 16 4" style="max-width: 160px">
+            <image x="0" y="0" width="16" height="4" class="image-light" href="/electrotech/img/4Passive-3.svg" />
+            <image x="0" y="0" width="16" height="4" class="image-dark" href="/electrotech/img/4Passive-3-dark.svg" />
+          </svg>
+        </div>
+      </div>
+      <h3>The voltage across a resistor is directly proportional to its current:</h3>
+      <div class="flex" style="margin: 2rem 0">
+        <svg viewBox="0 0 45 30" class="flex-mright" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="30" class="image-light" href="/electrotech/img/4Passive-4-en.svg" />
+          <image x="0" y="0" width="45" height="30" class="image-dark" href="/electrotech/img/4Passive-4-en-dark.svg" />
+        </svg>
+        <h3 style="margin-top: 0">Where R1 < R2</h3>
+      </div>
+      <h3>Calculation of dissipated power:</h3>
+      <p class="expression">$ P[W] = V ⋅ I = \dfrac{ \; V^2}{R} = I^2 ⋅ R $</p>
+      <p>
+        It is important to consider the maximum power of a resistor when building a circuit. In general, the maximum power of a resistor is between 200-600 [mW], but there are
+        higher power resistors, called wirewound resistors.
+      </p>
+      <h3>Nominal value and tolerance:</h3>
+      <p>
+        Resistors are characterized by both nominal value and tolerance. This is a percentage value that indicates the limits within which the manufacturer guarantees the
+        resistance. In many cases even a 5% difference is not a problem, in other cases it is essential to use a component with an accuracy of 0.1%.
+      </p>
+      <h3>Do 0 [Ω] resistors exist?</h3>
+      <p>
+        Yes, it is used, for example, when two traces would cross on a printed circuit board (PCB) and therefore a bridge, a jumper is needed. In addition, in case of repair,
+        such a resistor can be soldered out to break the circuit and its solder points can be used for measurements. Otherwise it might be used as a fuse.
+      </p>
+      <h2>Capacitor</h2>
+      <p>
+        Its job is to store energy. It can be considered a tiny battery with very low internal resistance. For this reason, both charging and discharging can happen very
+        quickly, unlike with ordinary batteries.
+      </p>
+      <svg viewBox="0 0 33 10" style="max-width: 330px">
+        <image x="0" y="0" width="33" height="10" href="/electrotech/img/4Passive-5.svg" />
+      </svg>
+      <h3>Symbols:</h3>
+      <div class="flex">
+        <div class="flex" style="align-items: center">
+          <p style="margin-right: 1rem">Non-polarized</p>
+          <svg viewBox="0 0 16 4" style="max-width: 160px; margin-right: 2rem">
+            <image x="0" y="0" width="16" height="4" class="image-light" href="/electrotech/img/4Passive-6.svg" />
+            <image x="0" y="0" width="16" height="4" class="image-dark" href="/electrotech/img/4Passive-6-dark.svg" />
+          </svg>
+        </div>
+        <div class="flex" style="align-items: center">
+          <p style="margin-right: 1rem">Polarized</p>
+          <svg viewBox="0 0 16 4" style="max-width: 160px">
+            <image x="0" y="0" width="16" height="4" class="image-light" href="/electrotech/img/4Passive-7.svg" />
+            <image x="0" y="0" width="16" height="4" class="image-dark" href="/electrotech/img/4Passive-7-dark.svg" />
+          </svg>
+        </div>
+      </div>
+      <h3>Capacitance:</h3>
+      <p style="margin-bottom: 0">Symbol: C</p>
+      <p>Unit: Farad [F]</p>
+      <p>
+        A higher capacity capacitor with a given current takes longer to charge, but it also takes longer to discharge, lasts longer. Even the highest capacity supercapacitors
+        do not currently compare with lithium and sodium batteries in terms of energy density, so they will not be replaced in the near future.
+      </p>
+      <h3>Voltage and charging:</h3>
+      <p>
+        As the voltage of a battery increases continuously during charging, so does the voltage of a capacitor, and the voltage to which the capacitor charges is equal to the
+        ratio of the charge flowed through it to the capacitance. A current-limiting resistor is used in the circuit. The capacitor's operation can be modelled as a membrane
+        that collects the charges in the wire. The discharge process is the same but in reverse.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem 0">
+        <svg viewBox="0 0 27 22" class="flex-mright" style="max-width: 270px">
+          <image x="0" y="0" width="27" height="22" class="image-light" href="/electrotech/img/4Passive-8-en.svg" />
+          <image x="0" y="0" width="27" height="22" class="image-dark" href="/electrotech/img/4Passive-8-en-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 45 33" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="33" class="image-light" href="/electrotech/img/4Passive-9-en.svg" />
+          <image x="0" y="0" width="45" height="33" class="image-dark" href="/electrotech/img/4Passive-9-en-dark.svg" />
+        </svg>
+      </div>
+      <div class="flex flex-center" style="align-items: baseline">
+        <p class="expression">$ V_C = \dfrac{1}{C} ⋅ \displaystyle\int_{0}^{t} I_C \, \,dt $</p>
+        <p class="expression" style="padding-top: 1.75rem; padding-bottom: 1.85rem">$ I_C = C⋅ \dfrac{dV_C}{dt} $</p>
+        <p class="expression" style="padding-top: 2.65rem; padding-bottom: 2.65rem">$ \tau = R ⋅ C $</p>
+      </div>
+      <h3>In case of DC:</h3>
+      <p>
+        If the time of charging is considered instantaneous, a capacitor behaves as an open circuit in the case of DC, in other words as an infinite resistance. Its current is
+        zero as it terminates the charge flow.
+      </p>
+      <div class="flex flex-center" style="gap: 1rem; margin-top: 2rem">
+        <video autoplay loop muted playsinline class="animation-vid">
+          <source src="anim/normalwire.mp4" type="video/mp4" />
+        </video>
+        <video autoplay loop muted playsinline class="animation-vid">
+          <source src="anim/chargecap.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <!-- .. -->
+      <!-- TEKERCS -->
+      <!-- .. -->
+      <h2>Inductor</h2>
+      <p>
+        By their nature, capacitors respond to voltage changes with a proportional change in current. In comparison, a coil responds to a change in current with voltage. If
+        the current is constant, there is no voltage drop across the coil. However, if there is a change (for example, a switch-off or switch-on), the voltage of the coil will
+        jump and this can even cause damage. Many devices are made up of coils, such as transformers, motors or relays.
+      </p>
+      <svg viewBox="0 0 38 10" style="max-width: 380px">
+        <image x="0" y="0" width="38" height="10" class="image-light" href="/electrotech/img/4Passive-10.svg" />
+        <image x="0" y="0" width="38" height="10" class="image-dark" href="/electrotech/img/4Passive-10-dark.svg" />
+      </svg>
+      <div class="flex" style="align-items: center">
+        <h3 style="margin: 0; margin-right: 1rem">Symbol:</h3>
+        <svg viewBox="0 0 16 4" style="max-width: 160px; margin-right: 2rem">
+          <image x="0" y="0" width="16" height="4" class="image-light" href="/electrotech/img/4Passive-11.svg" />
+          <image x="0" y="0" width="16" height="4" class="image-dark" href="/electrotech/img/4Passive-11-dark.svg" />
+        </svg>
+      </div>
+      <h3>Inductance:</h3>
+      <p style="margin-bottom: 0">Symbol: L</p>
+      <p>Unit: Henry [H]</p>
+      <p>
+        The current flowing through the coil creates a magnetic field around the coil. The field strength gradually increases and then stops increasing at a certain point. A
+        coil with a higher inductance can be made if the number of turns is larger. The inductance can be further increased by using an iron core.
+      </p>
+      <h3>Current and charging:</h3>
+      <p>
+        Simply, its operation is the reverse of that of a capacitor. Instead of the coil's voltage, the current increases exponentially after switching on, with a sudden jump
+        in voltage followed by a gradual decrease. Its behaviour can be modelled as a water mill whose rotation slowly adapts to the flow of water. At first there is a
+        pressure difference between the two sides, which gradually decreases.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem 0">
+        <svg viewBox="0 0 27 22" class="flex-mright" style="max-width: 270px">
+          <image x="0" y="0" width="27" height="22" class="image-light" href="/electrotech/img/4Passive-12-en.svg" />
+          <image x="0" y="0" width="27" height="22" class="image-dark" href="/electrotech/img/4Passive-12-en-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 45 33" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="33" class="image-light" href="/electrotech/img/4Passive-13-en.svg" />
+          <image x="0" y="0" width="45" height="33" class="image-dark" href="/electrotech/img/4Passive-13-en-dark.svg" />
+        </svg>
+      </div>
+      <div class="flex flex-center" style="align-items: baseline">
+        <p class="expression">$ I_L = \dfrac{1}{L} ⋅ \displaystyle\int_{0}^{t} V_L \, \,dt $</p>
+        <p class="expression" style="padding-top: 1.75rem; padding-bottom: 1.85rem">$ V_L = L ⋅ \dfrac{dI_L}{dt} $</p>
+        <p class="expression" style="padding-top: 1.75rem; padding-bottom: 1.8rem">$ \tau = \dfrac{L}{R} $</p>
+      </div>
+      <h3>In case of DC:</h3>
+      <p>
+        If the time of charging is considered instantaneous, the coil behaves as a short-circuit, in other words a zero resistance in the circuit. Its voltage is zero, since
+        there is no change in current. However, this is only an ideal case, in reality its resistance is not zero, but a specific value given in the data sheet.
+      </p>
+      <div class="flex flex-center" style="gap: 1rem; margin-top: 2rem">
+        <video autoplay loop muted playsinline class="animation-vid">
+          <source src="anim/normalwire.mp4" type="video/mp4" />
+        </video>
+        <video autoplay loop muted playsinline class="animation-vid">
+          <source src="anim/chargecap.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+
+    <script src="/js/dark.js"></script>
+  </body>
+</html>

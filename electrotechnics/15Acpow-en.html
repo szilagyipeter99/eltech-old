@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AC power - Electrotechnics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+  </head>
+
+  <body>
+    <h1>AC power</h1>
+    <div class="learning-content">
+      <h2>AC compared to DC</h2>
+      <p>
+        In a DC system, power is the product of voltage and current. In AC, three different powers are defined, since the difference between the voltage and current functions
+        is responsible for a partially negative power curve.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto">
+        <svg viewBox="0 0 51 28" class="flex-mright" style="max-width: 340px">
+          <image x="0" y="0" width="51" height="28" class="plus-1 image-light" href="/electrotech/img/15Acpow-1.svg" />
+          <image x="0" y="0" width="51" height="28" class="plus-1 image-dark" href="/electrotech/img/15Acpow-1-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 51 28" style="max-width: 340px">
+          <image x="0" y="0" width="51" height="28" class="plus-1 image-light" href="/electrotech/img/15Acpow-2-en.svg" />
+          <image x="0" y="0" width="51" height="28" class="plus-1 image-dark" href="/electrotech/img/15Acpow-2-en-dark.svg" />
+        </svg>
+      </div>
+      <h2>Real power</h2>
+      <p>
+        Real power is the useful (also known as active) power that is converted into the desired mechanical, light or thermal (or any other form of) energy during use by the
+        consumer. Its symbol is P and its unit is Watt [W].
+      </p>
+      <h3>Calculation:</h3>
+      <p class="expression" style="margin-bottom: 0.5rem">$ P[W] = V_{RMS} ⋅ I_{RMS} ⋅ cos(\varphi_V - \varphi_I) $</p>
+      <p class="expression">$ P = \dfrac{1}{2} ⋅ V_{p} ⋅ I_{p} ⋅ cos(\varphi_V - \varphi_I) $</p>
+      <h2>Reactive power</h2>
+      <p>
+        Reactive power is the power lost to charging and discharging of coils and capacitors in the circuit. Its symbol is Q, and its unit is Volt-ampere reactive [VAR]. If
+        negative, the circuit is dominated by capacitors (capacitive), if positive, the circuit is dominated by inductors (inductive). Ideally reactive power should be low.
+      </p>
+      <h3>Calculation:</h3>
+      <p class="expression" style="margin-bottom: 0.5rem">$ Q[V \! AR] = V_{RMS} ⋅ I_{RMS} ⋅ sin(\varphi_V - \varphi_I) $</p>
+      <p class="expression">$ Q = \dfrac{1}{2} ⋅ V_{p} ⋅ I_{p} ⋅ sin(\varphi_V - \varphi_I) $</p>
+      <h2>Apparent power</h2>
+      <p>
+        The product of the effective voltage and current is the apparent, or total power. It can also be calculated using the Real (P) and Reactive (Q) powers with the
+        Pythagoras theorem. Its symbol is S, its unit is Volt-ampere [VA].
+      </p>
+      <h3>Calculation:</h3>
+      <p class="expression" style="margin-bottom: 0.5rem">$ S[V \! A] = V_{RMS} ⋅ I_{RMS} $</p>
+      <p class="expression" style="margin-bottom: 0.5rem">$ S = \dfrac{1}{2} ⋅ V_{p} ⋅ I_{p} $</p>
+      <p class="expression">$ S = \sqrt{P^2 + Q^2} $</p>
+      <h2>Power Factor</h2>
+      <p>
+        The Power Factor is the ratio of real to apparent power, which is used to measure the proportion of power used that is useful. Its value is ideally 1 (=100%), which is
+        possible when there is no phase difference between the voltage and current. Reactive power, so the L and C components make this factor lower.
+      </p>
+      <h3>Calculation:</h3>
+      <p class="expression">$ PF = \dfrac{P[W]}{S[V \! A]} = cos(\varphi_V - \varphi_I) $</p>
+      <h2>Disadvantages of reactive power</h2>
+      <p>
+        Although reactive power is wasted power, it is still necessary to get all the electricity from the power plant to the consumer. The power is not used, but cables and
+        other components of the electricity network still become hotter, reducing the efficiency of the system.
+      </p>
+      <p>
+        Power plants and the grid need to be able to handle reactive power, which requires more equipment and more maintenance, increasing operating costs. Energy suppliers
+        can impose penalties for the excessive use of Q.
+      </p>
+    </div>
+
+    <script src="/js/dark.js"></script>
+  </body>
+</html>

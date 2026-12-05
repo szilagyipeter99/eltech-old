@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Impedance and its calculation - Electrotechnics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+    <style>
+      .plus-1 {
+        display: none;
+      }
+
+      .flex-mright.alt {
+        margin-right: 2rem;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Impedance and its calculation</h1>
+    <div class="learning-content">
+      <h2>The meaning of Reactance</h2>
+      <p>
+        An inductor behaves as a short circuit in the case of DC and behaves as an open circuit in AC. In other words, at a frequency of 0 [Hz], an inductor corresponds to a 0
+        [Ω] resistor, and at a high frequency it is a high value resistor, or simply an infinite resistance. The capacitor is the opposite, a short circuit at high frequency
+        and an open circuit in DC.
+      </p>
+      <p>
+        It can therefore be said that both components have resistive behaviour and their resistance depends on the frequency in the circuit. Reactance is the AC resistance of
+        an inductor or capacitor, measured in Ohms.
+      </p>
+      <h3>Inductor:</h3>
+      <div class="flex" style="align-items: center">
+        <p class="expression flex-mright" style="padding-left: 2rem; padding-right: 2rem">$ X_L = \omega ⋅ L $</p>
+        <svg viewBox="0 0 33 7" style="max-width: 330px">
+          <image x="0" y="0" width="33" height="7" class="image-light" href="/electrotech/img/14Imped-1.svg" />
+          <image x="0" y="0" width="33" height="7" class="image-dark" href="/electrotech/img/14Imped-1-dark.svg" />
+        </svg>
+      </div>
+      <h3>Capacitor:</h3>
+      <div class="flex" style="align-items: center; margin-bottom: 2rem">
+        <p class="expression flex-mright">$ X_C = \dfrac{1}{\omega ⋅ C}$</p>
+        <svg viewBox="0 0 33 7" style="max-width: 330px">
+          <image x="0" y="0" width="33" height="7" class="image-light" href="/electrotech/img/14Imped-2.svg" />
+          <image x="0" y="0" width="33" height="7" class="image-dark" href="/electrotech/img/14Imped-2-dark.svg" />
+        </svg>
+      </div>
+      <h2>The meaning of Impedance</h2>
+      <p>
+        If the resistances of all components are known in an RLC circuit, then the impedance (AC resistance) can be calculated. The impedance is a complex number that sums the
+        effects of the R, L and C components. Using impedance, power and other calculations are easily performed on the circuit.
+      </p>
+      <svg viewBox="0 0 45 10" style="max-width: 450px; margin: 2rem auto">
+        <image x="0" y="0" width="45" height="10" class="image-light" href="/electrotech/img/14Imped-3.svg" />
+        <image x="0" y="0" width="45" height="10" class="image-dark" href="/electrotech/img/14Imped-3-dark.svg" />
+      </svg>
+      <h3>Series RLC circuit impedance:</h3>
+      <p class="expression" style="margin-bottom: 0.5rem">$ Z = R + j ⋅ (X_L - X_C) $</p>
+      <p class="expression">$ Z = R + j ⋅ \left(\omega ⋅ L - \dfrac{1}{\omega ⋅ C} \right) $</p>
+      <h2>Expressing impedance</h2>
+      <p>
+        Impedance as a complex number is represented as a vector, where the coordinates of the vector are the real and imaginary parts of the number. However, the same vector
+        can also be given by its length and its angle.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem 0">
+        <button onclick="showImped()" class="flex-mright alt">?</button>
+        <div class="flex" style="justify-content: center">
+          <svg viewBox="0 0 45 23" style="max-width: 300px">
+            <image x="0" y="0" width="45" height="23" class="plus-1" href="/electrotech/img/14Imped-4-plus-1.svg" />
+            <image x="0" y="0" width="45" height="23" class="image-light" href="/electrotech/img/14Imped-4.svg" />
+            <image x="0" y="0" width="45" height="23" class="image-dark" href="/electrotech/img/14Imped-4-dark.svg" />
+          </svg>
+          <svg viewBox="0 0 45 23" style="max-width: 300px">
+            <image x="0" y="0" width="45" height="23" class="plus-1" href="/electrotech/img/14Imped-4-plus-2.svg" />
+            <image x="0" y="0" width="45" height="23" class="image-light" href="/electrotech/img/14Imped-4.svg" />
+            <image x="0" y="0" width="45" height="23" class="image-dark" href="/electrotech/img/14Imped-4-dark.svg" />
+          </svg>
+        </div>
+      </div>
+      <h3>A vector written in two ways:</h3>
+      <div class="flex">
+        <p class="expression">$ Z = 8 + j ⋅ 3 $</p>
+        <p class="expression">$ Z = 8.544 \, \angle \, 20.56° $</p>
+      </div>
+      <h3>Conversion formulas:</h3>
+      <div class="flex">
+        <p class="expression" style="padding-top: 1.95rem; padding-bottom: 1.95rem">$ |Z| = \displaystyle\sqrt{ R^2 + (X_L - X_C)^2 } $</p>
+        <p class="expression">$ \varphi = arctan \left( \dfrac{X_L - X_C}{R} \right) $</p>
+      </div>
+      <h2>Calculation of current</h2>
+      <p>
+        Polar coordinates (vector length, angle) can be used to describe the voltage and current of an RLC circuit in complex form. In this case, the vector length is the peak
+        value and the angle of the vector is the initial phase angle. Knowing the impedance of the circuit elements and the supply voltage, the peak and the angle of the
+        current can be calculated, which means the current function can be determined.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <svg viewBox="0 0 25 27" class="flex-mright" style="max-width: 250px">
+          <image x="0" y="0" width="25" height="27" class="image-light" href="/electrotech/img/14Imped-5-en.svg" />
+          <image x="0" y="0" width="25" height="27" class="image-dark" href="/electrotech/img/14Imped-5-en-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 51 31" style="max-width: 340px">
+          <image x="0" y="0" width="51" height="31" class="image-light" href="/electrotech/img/14Imped-6.svg" />
+          <image x="0" y="0" width="51" height="31" class="image-dark" href="/electrotech/img/14Imped-6-dark.svg" />
+        </svg>
+      </div>
+      <h3>Voltage in complex form:</h3>
+      <p class="expression">$ V(t) = V_{p} ⋅ sin(\omega ⋅ t + \varphi_V) = V_{p} \, \angle \, \varphi_V $</p>
+      <h3>Current using impedance:</h3>
+      <div class="flex">
+        <p class="expression">$ I(t) = \dfrac{V(t)}{Z} $</p>
+        <p class="expression">$ I_{p} \, \angle \, \varphi_I = \dfrac{V_{p} \, \angle \, \varphi_V}{Z} $</p>
+      </div>
+      <h3>The function of current:</h3>
+      <p class="expression">$ I(t) = I_{p} ⋅ sin(\omega ⋅ t + \varphi_I) $</p>
+      <h2>Additional formulas</h2>
+      <p>
+        The impedance as a complex vector length can be calculated from the ratio of the peak values or RMS values, and the impedance of a parallel RLC circuit can be
+        determined by reciprocals, similar to parallel resistors.
+      </p>
+      <h3>Magnitude of impedance:</h3>
+      <p class="expression">$ |Z| = \dfrac{V_{p}}{I_{p}} = \dfrac{V_{RMS}}{I_{RMS}} $</p>
+      <h3>Parallel RLC circuit impedance:</h3>
+      <p class="expression">$ \dfrac{1}{Z} = \dfrac{1}{R} + j ⋅ \left( \dfrac{1}{X_C} - \dfrac{1}{X_L} \right) $</p>
+    </div>
+  </body>
+
+  <script>
+    let p1 = false;
+    const showImped = () => {
+      arr = document.querySelectorAll(".plus-1");
+      arr.forEach((element) => {
+        element.style.display = p1 ? "none" : "block";
+      });
+      p1 = !p1;
+    };
+  </script>
+  <script src="/js/dark.js"></script>
+</html>

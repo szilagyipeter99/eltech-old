@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>Basic concepts - Electrotechnics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+    <style>
+      svg.atom,
+      svg.wire {
+        stroke: none;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Basic concepts</h1>
+    <div class="learning-content">
+      <h2>Atom</h2>
+      <p>
+        Everything in the world is made up of atoms, which are the fundamental building blocks of materials and molecules. The central part is the nucleus, which contains
+        positively charged protons and neutrally charged neutrons. The nucleus is surrounded by electron shells, on which negatively charged electrons orbit. Different charges
+        attract each other and similar charges repel each other. In metals, the electrons on the outer electron shells are less attracted and are easily displaced.
+      </p>
+      <div class="flex" style="margin: 2rem 0; align-items: center">
+        <svg viewBox="0 0 30 30" class="atom flex-mright" style="max-width: 300px">
+          <image x="0" y="0" width="30" height="30" class="image-light" href="/electrotech/img/2Basics-1.svg" />
+          <image x="0" y="0" width="30" height="30" class="image-dark" href="/electrotech/img/2Basics-1-dark.svg" />
+          <circle cx="8.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="0 15 15" to="360 15 15" dur="42s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="8.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="180 15 15" to="540 15 15" dur="42s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="6" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="0 15 15" to="360 15 15" dur="36s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="6" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="45 15 15" to="405 15 15" dur="36s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="6" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="90 15 15" to="450 15 15" dur="36s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="6" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="135 15 15" to="495 15 15" dur="36s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="6" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="180 15 15" to="540 15 15" dur="36s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="6" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="225 15 15" to="585 15 15" dur="36s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="6" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="270 15 15" to="630 15 15" dur="36s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="6" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="315 15 15" to="675 15 15" dur="36s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="0 15 15" to="360 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="20 15 15" to="380 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="40 15 15" to="400 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="60 15 15" to="420 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="80 15 15" to="440 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="100 15 15" to="460 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="120 15 15" to="480 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="140 15 15" to="500 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="160 15 15" to="520 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="180 15 15" to="540 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="200 15 15" to="560 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="220 15 15" to="580 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="240 15 15" to="600 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="260 15 15" to="620 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="280 15 15" to="640 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="300 15 15" to="660 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="320 15 15" to="680 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="3.5" cy="15" r="0.625" fill="#f97316">
+            <animateTransform attributeName="transform" type="rotate" from="340 15 15" to="700 15 15" dur="30s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="1" cy="15" r="0.625" fill="#0ea5e9">
+            <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 15 15" to="360 15 15" dur="20s" repeatCount="indefinite" />
+          </circle>
+        </svg>
+        <div class="label">
+          <h3 style="margin-top: 0">Example: Copper atom</h3>
+          <p>29 protons</p>
+          <p>36 neutrons</p>
+          <p>29 electrons (1 free)</p>
+        </div>
+      </div>
+      <p>
+        When voltage is applied to a piece of copper wire, electrons from the outer electron shell, which already move freely inside the material, start moving in the same
+        direction. Copper is one of the best conductors along with silver, gold and aluminium. In non-metals, ions flow instead of electrons (e.g. lithium ion in some
+        batteries).
+      </p>
+      <svg viewBox="0 0 45 19" class="wire" style="max-width: 450px; margin: 2rem auto">
+        <image x="0" y="0" width="45" height="19" class="image-light" href="/electrotech/img/2Basics-2.svg" />
+        <image x="0" y="0" width="45" height="19" class="image-dark" href="/electrotech/img/2Basics-2-dark.svg" />
+        <circle r="0.5" fill="#0ea5e9">
+          <animateMotion dur="0.75s" repeatCount="indefinite" path="M 1 5 Q 2 1 5 1 T 10 5 T 15 9 T 20 9 T 25 9 T 30 5 T 35 1" />
+        </circle>
+        <circle r="0.5" fill="#0ea5e9">
+          <animateMotion dur="0.75s" repeatCount="indefinite" begin="0.25s" path="M 5 9 Q 9 9 10 5 T 15 1 T 20 5 T 25 9 T 30 9 T 35 9 T 40 5" />
+        </circle>
+        <circle r="0.5" fill="#0ea5e9">
+          <animateMotion dur="0.75s" repeatCount="indefinite" begin="0.5s" path="M 10 18 Q 14 18 15 14 T 20 10 T 25 10 T 30 10 T 35 14 T 40 18" />
+        </circle>
+        <circle r="0.5" fill="#0ea5e9">
+          <animateMotion dur="0.75s" repeatCount="indefinite" begin="0.25s" path="M 5 9 H 15 Q 19 9 20 5 T 25 1 T 30 5 T 35 9 H 40" />
+        </circle>
+        <circle r="0.5" fill="#0ea5e9">
+          <animateMotion dur="0.75s" repeatCount="indefinite" path="M 5 10 H 20 Q 24 10 25 14 T 30 18 T 35 14 T 40 10" />
+        </circle>
+        <circle r="0.5" fill="#0ea5e9">
+          <animateMotion dur="0.75s" repeatCount="indefinite" begin="0.375s" path="M 1 5 Q 2 1 5 1 T 10 5 T 15 9 T 20 9 T 25 9 T 30 5 T 35 1" />
+        </circle>
+        <circle r="0.5" fill="#0ea5e9">
+          <animateMotion dur="0.75s" repeatCount="indefinite" begin="0.125s" path="M 5 9 Q 9 9 10 5 T 15 1 T 20 5 T 25 9 T 30 9 T 35 9 T 40 5" />
+        </circle>
+        <circle r="0.5" fill="#0ea5e9">
+          <animateMotion dur="0.75s" repeatCount="indefinite" begin="0.125s" path="M 10 18 Q 14 18 15 14 T 20 10 T 25 10 T 30 10 T 35 14 T 40 18" />
+        </circle>
+        <circle r="0.5" fill="#0ea5e9">
+          <animateMotion dur="0.75s" repeatCount="indefinite" begin="0.625s" path="M 5 9 H 15 Q 19 9 20 5 T 25 1 T 30 5 T 35 9 H 40" />
+        </circle>
+        <circle r="0.5" fill="#0ea5e9">
+          <animateMotion dur="0.75s" repeatCount="indefinite" begin="0.375s" path="M 5 10 H 20 Q 24 10 25 14 T 30 18 T 35 14 T 40 10" />
+        </circle>
+        <image x="0" y="0" width="45" height="19" href="/electrotech/img/2Basics-3.svg" />
+      </svg>
+      <h2>Charge</h2>
+      <p style="margin-bottom: 0">Symbol: Q</p>
+      <p>Unit: Coulomb [C]</p>
+      <p>1 Coulomb = 6 242 000 000 000 000 000 Electron's charge (6,242 · 10<sup>18</sup>)</p>
+      <h2>Voltage</h2>
+      <p style="margin-bottom: 0">Symbol: V</p>
+      <p>Unit: Volt [V]</p>
+      <p>
+        Work is required to separate charges, and the more charges are to be separated, the more work is needed. This concept is related to potential energy stored in a system
+        where charges are separated. Voltage is the measure of how much work would be done to move a unit charge (1 C) between two points.
+      </p>
+      <p class="expression">$ V[V] = \dfrac{W[J]}{Q[C]} $</p>
+      <h2>Potential</h2>
+      <p>
+        Voltage is always between two points. Voltage measured with respect to a reference point is called potential, so voltage is a potential difference between two points.
+        The reference point is called zero potential or ground.
+      </p>
+      <h2>Current</h2>
+      <p style="margin-bottom: 0">Symbol: I</p>
+      <p>Unit: Amper [A]</p>
+      <p>
+        The amount of charge flowing through a wire of a given cross-section in a given time. It is driven by voltage, and can occur in metals, certain liquids (electrolytes)
+        and ionized gases. It is also called Amperage.
+      </p>
+      <p class="expression">$ I[A] = \dfrac{Q[C]}{t[s]} $</p>
+      <h2>Resistance</h2>
+      <p style="margin-bottom: 0">Symbol: R</p>
+      <p>Unit: Ohm [Ω]</p>
+      <p>
+        The property of a conductor to oppose the movement of charge carriers. It varies depending on the material, size and temperature of the conductor. Ohm's law states
+        that resistance is the ratio of voltage to current.
+      </p>
+      <p><b>Ohm's law:</b></p>
+      <p class="expression">$ R[Ω] = \dfrac{V}{I} $</p>
+      <h2>Electrical resistivity</h2>
+      <p>
+        The quality of the material as a conductor is characterised by its electrical resistivity. The lower the resistivity, the better the conductor. Shorter or thicker
+        wires also have lower resistance, less energy is lost within them.
+      </p>
+      <p class="expression">$ R = \rho ⋅ \dfrac{l[m]}{A[mm^2]} $</p>
+      <h2>Temperature dependence</h2>
+      <p>
+        The smaller the $ \alpha $ coefficient, the less the resistance changes with temperature. The resistance of conductive materials also decreases as their temperature
+        decreases, and when they heat up, their resistance increases.
+      </p>
+      <p class="expression">$ R = R_0 ⋅ (1 + \alpha ⋅ \Delta T) $</p>
+      <h2>Electrical energy</h2>
+      <p style="margin-bottom: 0">Symbol: W</p>
+      <p>Unit: Watt-hour [Wh]</p>
+      <p>
+        Electricity consumed or produced between two points in a circuit. The electricity bill is calculated on the basis of the kilowatt-hours consumed during the year, and
+        the capacity of batteries is also given in kWh or Wh.
+      </p>
+      <p class="expression">$ 1[Wh] = 1[V] ⋅ 1[A] ⋅ 1[h] $</p>
+      <h2>Power</h2>
+      <p style="margin-bottom: 0">Symbol: P</p>
+      <p>Unit: Watt [W]</p>
+      <p>
+        Electricity consumed or produced at a given moment. When the power of a device is specified, it usually refers to the maximum power, such as the power used when a
+        cooling fan operates at its highest speed setting.
+      </p>
+      <p class="expression">$ P[W] = V ⋅ I $</p>
+      <h2>Efficiency</h2>
+      <p>
+        The ratio of useful power to absorbed (total) power. The efficiency of a solar panel is around 25%, so around 75% of the sun's energy is not converted. In a power
+        supply with 90% efficiency, one tenth of the absorbed power is lost, for example due to heat. Electric cars are almost five times more efficient than ICE cars.
+      </p>
+      <p class="expression">$ \mu[\%] = \dfrac{P_u}{P_t} $</p>
+    </div>
+
+    <script src="/js/dark.js"></script>
+  </body>
+</html>

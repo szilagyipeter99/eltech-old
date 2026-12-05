@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basics of AC - Electrotechnics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+    <style>
+      .plus-1,
+      .plus-2 {
+        display: none;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Basics of AC</h1>
+    <div class="learning-content">
+      <h2>DC and AC difference</h2>
+      <p>
+        In direct Current (DC), the voltage and current may vary, but they do not change sign, the charges always flow in the same direction. With alternating current (AC),
+        the charges also change direction as a function of time.
+      </p>
+      <div class="flex flex-center" style="margin-top: 2rem">
+        <svg viewBox="0 0 26 18" class="flex-mright" style="max-width: 260px">
+          <image x="0" y="0" width="26" height="16" class="image-light" href="/electrotech/img/3Circuit-7-en.svg" />
+          <image x="0" y="0" width="26" height="16" class="image-dark" href="/electrotech/img/3Circuit-7-en-dark.svg" />
+
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 10 1 21 1 21 15 10 15 z" />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 15 1 21 1 21 15 10 15 10 1 z" />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 20 1 21 1 21 15 10 15 10 1 z" />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 21 5 21 15 10 15 10 1 21 1 z" />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 21 10 21 15 10 15 10 1 21 1 z" />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 21 15 10 15 10 1 21 1 z" />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 16 15 10 15 10 1 21 1 21 15 z" />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 11 15 10 15 10 1 21 1 21 15 z" />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 10 11 10 1 21 1 21 15 10 15 z" />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 10 6 L 10 1 L 21 1 L 21 15 L 10 15 z" />
+          </circle>
+        </svg>
+        <svg viewBox="0 0 25 16" style="max-width: 250px">
+          <image x="0" y="0" width="25" height="16" class="image-light" href="/electrotech/img/12Acintro-1-en.svg" />
+          <image x="0" y="0" width="25" height="16" class="image-dark" href="/electrotech/img/12Acintro-1-en-dark.svg" />
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion
+              dur="5s"
+              repeatCount="indefinite"
+              path="M 9 1 L 20 1 L 20 15 L 9 15 L 9 1 L 9 15 L 20 15 L 20 1 L 9 1"
+              calcMode="spline"
+              keySplines="0.6 0 0.4 1;0.6 0 0.4 1"
+              keyPoints="0;0.5;1"
+              keyTimes="0;0.5;1"
+            />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion
+              dur="5s"
+              repeatCount="indefinite"
+              path="M 14 1 L 20 1 L 20 15 L 9 15 L 9 1 L 14 1 L 9 1 L 9 15 L 20 15 L 20 1 L 14 1"
+              calcMode="spline"
+              keySplines="0.6 0 0.4 1;0.6 0 0.4 1"
+              keyPoints="0;0.5;1"
+              keyTimes="0;0.5;1"
+            />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion
+              dur="5s"
+              repeatCount="indefinite"
+              path="M 19 1 L 20 1 L 20 15 L 9 15 L 9 1 L 19 1 L 9 1 L 9 15 L 20 15 L 20 1 L 19 1"
+              calcMode="spline"
+              keySplines="0.6 0 0.4 1;0.6 0 0.4 1"
+              keyPoints="0;0.5;1"
+              keyTimes="0;0.5;1"
+            />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion
+              dur="5s"
+              repeatCount="indefinite"
+              path="M 20 5 L 20 15 L 9 15 L 9 1 L 20 1 L 20 5 L 20 1 L 9 1 L 9 15 L 20 15 L 20 5"
+              calcMode="spline"
+              keySplines="0.6 0 0.4 1;0.6 0 0.4 1"
+              keyPoints="0;0.5;1"
+              keyTimes="0;0.5;1"
+            />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion
+              dur="5s"
+              repeatCount="indefinite"
+              path="M 20 10 L 20 15 L 9 15 L 9 1 L 20 1 L 20 10 L 20 1 L 9 1 L 9 15 L 20 15 L 20 10"
+              calcMode="spline"
+              keySplines="0.6 0 0.4 1;0.6 0 0.4 1"
+              keyPoints="0;0.5;1"
+              keyTimes="0;0.5;1"
+            />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion
+              dur="5s"
+              repeatCount="indefinite"
+              path="M 20 15 L 9 15 L 9 1 L 20 1 L 20 15 L 20 1 L 9 1 L 9 15 L 20 15"
+              calcMode="spline"
+              keySplines="0.6 0 0.4 1;0.6 0 0.4 1"
+              keyPoints="0;0.5;1"
+              keyTimes="0;0.5;1"
+            />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion
+              dur="5s"
+              repeatCount="indefinite"
+              path="M 15 15 L 9 15 L 9 1 L 20 1 L 20 15 L 15 15 L 20 15 L 20 1 L 9 1 L 9 15 L 15 15"
+              calcMode="spline"
+              keySplines="0.6 0 0.4 1;0.6 0 0.4 1"
+              keyPoints="0;0.5;1"
+              keyTimes="0;0.5;1"
+            />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion
+              dur="5s"
+              repeatCount="indefinite"
+              path="M 10 15 L 9 15 L 9 1 L 20 1 L 20 15 L 10 15 L 20 15 L 20 1 L 9 1 L 9 15 L 10 15"
+              calcMode="spline"
+              keySplines="0.6 0 0.4 1;0.6 0 0.4 1"
+              keyPoints="0;0.5;1"
+              keyTimes="0;0.5;1"
+            />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion
+              dur="5s"
+              repeatCount="indefinite"
+              path="M 9 11 L 9 1 L 20 1 L 20 15 L 9 15 L 9 11 L 9 15 L 20 15 L 20 1 L 9 1 L 9 11"
+              calcMode="spline"
+              keySplines="0.6 0 0.4 1;0.6 0 0.4 1"
+              keyPoints="0;0.5;1"
+              keyTimes="0;0.5;1"
+            />
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion
+              dur="5s"
+              repeatCount="indefinite"
+              path="M 9 6 L 9 1 L 20 1 L 20 15 L 9 15 L 9 6 L 9 15 L 20 15 L 20 1 L 9 1 L 9 6"
+              calcMode="spline"
+              keySplines="0.6 0 0.4 1;0.6 0 0.4 1"
+              keyPoints="0;0.5;1"
+              keyTimes="0;0.5;1"
+            />
+          </circle>
+        </svg>
+      </div>
+      <h2>Periodic signals</h2>
+      <p>
+        The most common periodic AC signals are sine wave, square wave, triangle wave and sawtooth. Amplitude, period, frequency, slope, phase angle, offset and RMS voltage
+        are all parameters which describe them.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center; gap: 1rem">
+        <svg viewBox="0 0 30 17" style="max-width: 200px">
+          <image x="0" y="0" width="30" height="17" class="image-light" href="/electrotech/img/12Acintro-2.svg" />
+          <image x="0" y="0" width="30" height="17" class="image-dark" href="/electrotech/img/12Acintro-2-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 30 17" style="max-width: 200px">
+          <image x="0" y="0" width="30" height="17" class="image-light" href="/electrotech/img/12Acintro-3.svg" />
+          <image x="0" y="0" width="30" height="17" class="image-dark" href="/electrotech/img/12Acintro-3-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 30 17" style="max-width: 200px">
+          <image x="0" y="0" width="30" height="17" class="image-light" href="/electrotech/img/12Acintro-4.svg" />
+          <image x="0" y="0" width="30" height="17" class="image-dark" href="/electrotech/img/12Acintro-4-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 30 17" style="max-width: 200px">
+          <image x="0" y="0" width="30" height="17" class="image-light" href="/electrotech/img/12Acintro-5.svg" />
+          <image x="0" y="0" width="30" height="17" class="image-dark" href="/electrotech/img/12Acintro-5-dark.svg" />
+        </svg>
+      </div>
+      <h2>Simple sine wave</h2>
+      <p>
+        In homes, sockets supply alternating current. The AC voltage produced by the generators of the electricity supplier is a sine wave with a voltage of 230V and a
+        frequency of 50Hz. These values vary by continent.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <button onclick="showSin1()">?</button>
+        <svg viewBox="0 0 45 36" class="flex-mright" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="36" class="image-light" href="/electrotech/img/12Acintro-6-en.svg" />
+          <image x="0" y="0" width="45" height="36" class="image-dark" href="/electrotech/img/12Acintro-6-en-dark.svg" />
+          <image x="0" y="0" width="45" height="36" class="image-light plus-1" href="/electrotech/img/12Acintro-6-plus.svg" />
+          <image x="0" y="0" width="45" height="36" class="image-dark plus-1" href="/electrotech/img/12Acintro-6-plus-dark.svg" />
+        </svg>
+        <div class="label">
+          <p style="margin-bottom: 0.5rem"><b>A:</b> Amplitude/Peak voltage $ (V_{p}) $</p>
+          <p style="margin-bottom: 0.5rem"><b>B:</b> Peak-to-peak voltage $ (V_{p-p}) $</p>
+          <p><b>C:</b> Period $ (T) $</p>
+        </div>
+      </div>
+      <h3>Frequency:</h3>
+      <p class="expression">$ f[Hz] = \dfrac{1}{T} $</p>
+      <h3>Angular frequency:</h3>
+      <p class="expression">$ \omega \left[\dfrac{rad}{s}\right] = 2\pi ⋅ f = \dfrac{2\pi}{T} $</p>
+      <h3>Voltage function:</h3>
+      <p class="expression">$ V(t) = V_{p} ⋅ sin(\omega ⋅ t) $</p>
+      <h2>Introduction of Phase angle and Offset</h2>
+      <p>
+        Any signal can be shifted horizontally and vertically. Vertical shift is called offset, while the horizontal shift is called phase shift. A signal can be delayed
+        relative to another. A difference of exactly 180° is an inverted signal.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <button onclick="showSin2()">?</button>
+        <svg viewBox="0 0 45 36" class="flex-mright" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="36" class="image-light" href="/electrotech/img/12Acintro-7-en.svg" />
+          <image x="0" y="0" width="45" height="36" class="image-dark" href="/electrotech/img/12Acintro-7-en-dark.svg" />
+          <image x="0" y="0" width="45" height="36" class="image-light plus-2" href="/electrotech/img/12Acintro-7-plus.svg" />
+          <image x="0" y="0" width="45" height="36" class="image-dark plus-2" href="/electrotech/img/12Acintro-7-plus-dark.svg" />
+        </svg>
+        <div class="label">
+          <p style="margin-bottom: 0.5rem"><b>A:</b> Amplitude/Peak voltage $ (V_{p}) $</p>
+          <p style="margin-bottom: 0.5rem"><b>B:</b> Peak-to-peak voltage $ (V_{p-p}) $</p>
+          <p style="margin-bottom: 0.5rem"><b>C:</b> Period $ (T) $</p>
+          <p style="margin-bottom: 0.5rem"><b>D:</b> Time delay $ (\Delta t) $</p>
+          <p><b>E:</b> Offset voltage $ (V_{DC}) $</p>
+        </div>
+      </div>
+      <h3>Offset voltage:</h3>
+      <p class="expression">$ V_{DC} = \dfrac{1}{T} ⋅ \displaystyle\int_{0}^{T} V(t) \, \,dt $</p>
+      <h3>Phase angle:</h3>
+      <div class="flex">
+        <p class="expression">$ \dfrac{\varphi}{360°} = - \dfrac{\Delta t}{T} $</p>
+        <p class="expression" style="padding-top: 2.37rem; padding-bottom: 2.37rem">$ \varphi = - \omega ⋅ \Delta t $</p>
+      </div>
+      <h3>Voltage function:</h3>
+      <p class="expression">$ V(t) = V_{p} ⋅ sin(\omega ⋅ t + \varphi) + V_{DC} $</p>
+
+      <h2>What is RMS voltage?</h2>
+      <p>
+        The abbreviation is Root Mean Square. It is the effective voltage, which shows how much DC voltage a given AC voltage signal corresponds to. In Europe, the peak
+        voltage value is not the commonly known 230V, because it is actually the RMS voltage. The peak value is obviously higher, around 325V.
+      </p>
+      <svg viewBox="0 0 66 17" style="max-width: 440px">
+        <image x="0" y="0" width="66" height="17" class="image-light" href="/electrotech/img/12Acintro-8.svg" />
+        <image x="0" y="0" width="66" height="17" class="image-dark" href="/electrotech/img/12Acintro-8-dark.svg" />
+      </svg>
+      <h3>Calculation by integration:</h3>
+      <p class="expression">$ V_{RMS} = \sqrt{ \dfrac{1}{T} ⋅ \displaystyle\int_{0}^{T} V^2(t) \, \,dt } $</p>
+      <h3>Perfect sine wave:</h3>
+      <p class="expression">$ V_{RMS} = \dfrac{V_{p}}{\sqrt{2}} $</p>
+    </div>
+  </body>
+
+  <script>
+    let p1 = false;
+    let p2 = false;
+    const showSin1 = () => {
+      arr = document.querySelectorAll(".plus-1");
+      arr.forEach((element) => {
+        element.style.display = p1 ? "none" : "block";
+      });
+      p1 = !p1;
+    };
+    const showSin2 = () => {
+      arr = document.querySelectorAll(".plus-2");
+      arr.forEach((element) => {
+        element.style.display = p2 ? "none" : "block";
+      });
+      p2 = !p2;
+    };
+  </script>
+  <script src="/js/dark.js"></script>
+</html>

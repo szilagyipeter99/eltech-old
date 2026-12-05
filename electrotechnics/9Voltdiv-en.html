@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voltage divider - Electrotechnics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+  </head>
+
+  <body>
+    <h1>Voltage divider</h1>
+    <div class="learning-content">
+      <h2>Dividing the voltage</h2>
+      <p>
+        When resistors are connected in series, the supply voltage is divided between them. Across resistors with a higher value there is more voltage and across lower value
+        ones there is less. The ratio of voltages is the same as the ratio of resistances, and with some rearrangement, a general formula for voltage dividers is made.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin-top: 2rem; margin-bottom: 2rem">
+        <svg viewBox="0 0 33 22" class="flex-mright" style="max-width: 330px">
+          <image x="0" y="0" width="33" height="22" class="image-light" href="/electrotech/img/9Voltdiv-1-en.svg" />
+          <image x="0" y="0" width="33" height="22" class="image-dark" href="/electrotech/img/9Voltdiv-1-en-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 36 18" style="max-width: 360px">
+          <image x="0" y="0" width="36" height="18" class="image-light" href="/electrotech/img/9Voltdiv-2-en.svg" />
+          <image x="0" y="0" width="36" height="18" class="image-dark" href="/electrotech/img/9Voltdiv-2-en-dark.svg" />
+        </svg>
+      </div>
+      <div class="flex">
+        <p class="expression">$ \dfrac{V_{R1}}{V_{R2}} = \dfrac{R_1}{R_2} $</p>
+        <p class="expression">$ \dfrac{V_{R1}}{V_0} = \dfrac{R_1}{R_1 + R_2} $</p>
+        <p class="expression">$ \dfrac{V_{R2}}{V_0} = \dfrac{R_2}{R_1 + R_2} $</p>
+      </div>
+      <div class="flex">
+        <p class="expression">$ V_{R1} = V_{0} ⋅ \dfrac{R_1}{R_1 + R_2} $</p>
+        <p class="expression">$ V_{R2} = V_{0} ⋅ \dfrac{R_2}{R_1 + R_2} $</p>
+      </div>
+      <h3>General formula:</h3>
+      <p class="expression">$ V_{out} = V_{in} ⋅ \dfrac{R_{meas.}}{R_{total}} $</p>
+      <h2>Potentiometer</h2>
+      <p>
+        A variable resistor with three connections operating on the principle of voltage dividers. It may be rotary or slide type, linear or logarithmic, single- or
+        multi-turn. Between its two terminals it can take any value from zero to the maximum value specified by the manufacturer. A similar but very different component is the
+        rotary encoder, which is not a resistor, has no end positions and usually rotates in little steps.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin-top: 2rem; margin-bottom: 2rem">
+        <svg viewBox="0 0 18 20" class="flex-mright" style="max-width: 180px">
+          <image x="0" y="0" width="18" height="20" href="/electrotech/img/9Voltdiv-3.svg" />
+          <path d="M 1.25 9 9 9" stroke="black" stroke-width="10px" stroke-linecap="round">
+            <animateTransform
+              attributeName="transform"
+              type="rotate"
+              dur="10s"
+              calcMode="spline"
+              repeatCount="indefinite"
+              keySplines="0.1 0 0.5 1;0.1 0 0.5 1;0.1 0 0.5 1;0.1 0 0.5 1"
+              values="-50 9 9;200 9 9;80 9 9;140 9 9;-50 9 9"
+            />
+          </path>
+        </svg>
+        <svg viewBox="0 0 33 20" style="max-width: 330px">
+          <image x="0" y="0" width="33" height="20" class="image-light" href="/electrotech/img/9Voltdiv-4-en.svg" />
+          <image x="0" y="0" width="33" height="20" class="image-dark" href="/electrotech/img/9Voltdiv-4-en-dark.svg" />
+        </svg>
+      </div>
+      <h2>Formula examples</h2>
+      <div class="flex" style="align-items: center; margin-top: 2rem; margin-bottom: 2rem">
+        <svg viewBox="0 0 33 30" class="flex-mright" style="max-width: 330px">
+          <image x="0" y="0" width="33" height="30" class="image-light" href="/electrotech/img/9Voltdiv-5-en.svg" />
+          <image x="0" y="0" width="33" height="30" class="image-dark" href="/electrotech/img/9Voltdiv-5-en-dark.svg" />
+        </svg>
+        <p class="expression">$ V_{out} = V_0 ⋅ \dfrac{R_1}{R_1 + R_2 + (R_3 \times R_4)} $</p>
+      </div>
+      <div class="flex" style="align-items: center; margin-top: 2rem; margin-bottom: 2rem">
+        <svg viewBox="0 0 41 22" class="flex-mright" style="max-width: 410px">
+          <image x="0" y="0" width="41" height="22" class="image-light" href="/electrotech/img/9Voltdiv-6-en.svg" />
+          <image x="0" y="0" width="41" height="22" class="image-dark" href="/electrotech/img/9Voltdiv-6-en-dark.svg" />
+        </svg>
+        <p class="expression">$ V_{out} = V_0 ⋅ \dfrac{R_2 \times R_3}{R_1+ (R_2 \times R_3)} $</p>
+      </div>
+      <h2>Two-step voltage divider</h2>
+      <p>
+        There are cases when it is not possible to present the present the divider formula in a single fraction, but only in multiple steps. Taking advantage of the fact that
+        in the case of parallel connection, the voltage is the same across all branches, the formula must first be written up considering the first pair of nodes, and then a
+        successive fraction for the following branch.
+      </p>
+      <svg viewBox="0 0 44 20" class="flex-mright" style="max-width: 440px">
+        <image x="0" y="0" width="44" height="20" class="image-light" href="/electrotech/img/9Voltdiv-7-en.svg" />
+        <image x="0" y="0" width="44" height="20" class="image-dark" href="/electrotech/img/9Voltdiv-7-en-dark.svg" />
+      </svg>
+      <p class="expression">$ V_{out} = V_0 ⋅ \dfrac{R_2 \times (R_3 + R_4)}{R_1 + R_2 \times (R_3 + R_4)} ⋅ \dfrac{R_4}{R_3 + R_4} $</p>
+    </div>
+
+    <script src="/js/dark.js"></script>
+  </body>
+</html>

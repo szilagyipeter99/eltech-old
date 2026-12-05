@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Achieving maximum power - Electrotechnics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+  </head>
+
+  <body>
+    <h1>Achieving maximum power</h1>
+    <div class="learning-content">
+      <h2>Load voltage and current</h2>
+      <p>
+        A number of observations can be made on a practical voltage source and its load resistor. The voltage across the load can be calculated with voltage division and the
+        current can be calculated with Ohm's law.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin-top: 2rem">
+        <svg viewBox="0 0 28 24" class="flex-mright" style="max-width: 280px">
+          <image x="0" y="0" width="28" height="24" class="image-light" href="/electrotech/img/6Sources-3-en.svg" />
+          <image x="0" y="0" width="28" height="24" class="image-dark" href="/electrotech/img/6Sources-3-en-dark.svg" />
+        </svg>
+        <div>
+          <p class="expression" style="margin-bottom: 0.5rem">$ V_l = V_0 ⋅ \dfrac{R_l}{R_i + R_l} $</p>
+          <p class="expression">$ I = \dfrac{V_0}{R_i + R_l} $</p>
+        </div>
+      </div>
+      <h2>Efficiency of the load</h2>
+      <p>
+        Efficiency is the ratio of useful and total power. In the series circuit above, because current is common, it can be calculated with voltages instead, and using the
+        formula above, efficiency becomes the ratio of resistances. As the load increases, efficiency also increases, as more voltage falls across the high load, less falls
+        across the internal resistor. Thus the ratio becomes higher.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin-top: 2rem">
+        <svg viewBox="0 0 45 29" class="flex-mright" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="29" class="image-light" href="/electrotech/img/11Powmatch-1-en.svg" />
+          <image x="0" y="0" width="45" height="29" class="image-dark" href="/electrotech/img/11Powmatch-1-en-dark.svg" />
+        </svg>
+        <p class="expression">$ \mu_l = \dfrac{P_l}{P_0} = \dfrac{V_l}{V_0} = \dfrac{R_l}{R_i + R_l} $</p>
+      </div>
+      <h2>Power of the load</h2>
+      <p>
+        Power is the product of voltage and current. Unlike the efficiency, the power output curve does not increase in a strict monotonic fashion, but first increases and
+        then slowly decreases as the load increases. This means that there is a load point at which the maximum possible power can be extracted from a voltage source.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin-top: 2rem">
+        <svg viewBox="0 0 45 30" class="flex-mright" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="30" class="image-light" href="/electrotech/img/11Powmatch-2-en.svg" />
+          <image x="0" y="0" width="45" height="30" class="image-dark" href="/electrotech/img/11Powmatch-2-en-dark.svg" />
+        </svg>
+        <p class="expression">$ P_l = V_l ⋅ I = \dfrac{V_0^2 ⋅ R_l}{(R_i + R_l)^2} $</p>
+      </div>
+      <h2>Maximum Power</h2>
+      <p>
+        The maximum position of the power curve is exactly the same as the internal resistance. This means that the maximum possible power can be drawn from a power source
+        when the load resistance is the same as the internal resistance of the generator. By plotting the power against the efficiency curve, it is clear that the efficiency
+        is only 50% at maximum power. Better efficiency can be achieved at the expense of power.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin-top: 2rem; margin-bottom: 2rem">
+        <svg viewBox="0 0 45 30" class="flex-mright" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="30" class="image-light" href="/electrotech/img/11Powmatch-3-en.svg" />
+          <image x="0" y="0" width="45" height="30" class="image-dark" href="/electrotech/img/11Powmatch-3-en-dark.svg" />
+        </svg>
+        <div>
+          <p class="expression" style="margin-bottom: 0.5rem">$ R_l = R_i $</p>
+          <p class="expression">$ P_{max} = \dfrac{V_0^2}{4 ⋅ R_i} $</p>
+        </div>
+      </div>
+      <p>
+        Matching impedance (AC resistance) is an essential design step in many areas, whether it's maximising the power transferred between the phone and the charger in a
+        wireless charger, between amplifiers and speakers, or between the antenna, the signal transmission line (e.g. coax cable) and the transmitter/receiver in radio
+        frequency (RF) and microwave systems.
+      </p>
+      <h2>
+        Solar Panels: MPPT <br />
+        (Maximum Power Point Tracking)
+      </h2>
+      <p>
+        Another example is the MPPT type solar charge controller. Their task is to follow the highest power point and load the panel accordingly, so that there is less loss
+        and the connected battery charges faster. The V-I curves of solar panels decrease slowly at first and then suddenly drops, and the amount of current depends on the
+        strength of the solar radiation. The MPP is somewhere at the beginning of the current drop.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem 0">
+        <svg viewBox="0 0 45 30" class="flex-mright" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="30" class="image-light" href="/electrotech/img/11Powmatch-4-en.svg" />
+          <image x="0" y="0" width="45" height="30" class="image-dark" href="/electrotech/img/11Powmatch-4-en-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 45 30" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="30" class="image-light" href="/electrotech/img/11Powmatch-5-en.svg" />
+          <image x="0" y="0" width="45" height="30" class="image-dark" href="/electrotech/img/11Powmatch-5-en-dark.svg" />
+        </svg>
+      </div>
+    </div>
+
+    <script src="/js/dark.js"></script>
+  </body>
+</html>

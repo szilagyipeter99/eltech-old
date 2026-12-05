@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kirchhoff's laws - Electrotechnics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+  </head>
+
+  <body>
+    <div class="paper-wrap">
+      <div class="paper-dotted">
+        <h1>Kirchhoff's laws</h1>
+        <div class="learning-content">
+          <h2>Current law</h2>
+          <p>
+            According to Kirchhoff's current law the algebraic sum of the currents flowing into and out of a node is zero, charges cannot accumulate and cannot be created in a
+            node. As much current flows in, as much will flow out.
+          </p>
+          <svg viewBox="0 0 29 12" style="max-width: 290px">
+            <image x="0" y="0" width="29" height="12" class="image-light" href="/electrotech/img/7Kirchh-1.svg" />
+            <image x="0" y="0" width="29" height="12" class="image-dark" href="/electrotech/img/7Kirchh-1-dark.svg" />
+          </svg>
+          <h3>From the diagram above:</h3>
+          <p class="expression">$ I_1 - I_2 + I_3 = 0 $</p>
+          <h2>Voltage law</h2>
+          <p>
+            In a closed loop, the algebraic sum of the voltages is zero. To use this law, take an arbitrary direction around the loop and calculate the voltage of each element
+            accordingly. The voltage of resistors is the product of the resistance and the current, according to Ohm's law. The sign is determined by the relationship between
+            the assumed current direction and the arbitrary direction. Similarly the signs of voltage sources depend on the arbitrary direction, as well. If directions are
+            opposite, the sign becomes negative.
+          </p>
+          <svg viewBox="0 0 38 32" style="max-width: 370px">
+            <image x="0" y="0" width="37" height="32" class="image-light" href="/electrotech/img/7Kirchh-2-en.svg" />
+            <image x="0" y="0" width="37" height="32" class="image-dark" href="/electrotech/img/7Kirchh-2-en-dark.svg" />
+          </svg>
+          <h3>From the diagram above:</h3>
+          <p class="expression">$ - V_1 + I_1 ⋅ (R_1 + R_2) - I_2 ⋅ (R_3 + R_4) + I_3 ⋅ R_5 = 0 $</p>
+          <h2>Example task</h2>
+          <p>
+            By applying both Kirchhoff's laws to the following two-loop circuit, its currents can be calculated, since the three currents of the three branches form a system
+            of equations that can be solved with any method.
+          </p>
+          <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+            <svg viewBox="0 0 54 32" class="flex-mright" style="max-width: 540px">
+              <image x="0" y="0" width="54" height="32" class="image-light" href="/electrotech/img/7Kirchh-3-en.svg" />
+              <image x="0" y="0" width="54" height="32" class="image-dark" href="/electrotech/img/7Kirchh-3-en-dark.svg" />
+            </svg>
+            <div class="label">
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem">
+                <p>$ V_1 = 7 \, [V] $</p>
+                <p>$ R_3 = 10 \, [Ω] $</p>
+                <p>$ V_2 = 9 \, [V] $</p>
+                <p>$ R_4 = 12 \, [Ω] $</p>
+                <p>$ R_1 = 6 \, [Ω] $</p>
+                <p>$ R_5 = 14 \, [Ω] $</p>
+                <p>$ R_2 = 8 \, [Ω] $</p>
+                <p>$ R_6 = 16 \, [Ω] $</p>
+              </div>
+            </div>
+          </div>
+          <h3>Voltage laws:</h3>
+          <div class="flex">
+            <p class="expression">$ -V_1 + I_1 ⋅ (R_1 + R_2) + I_2 ⋅ (R_3 + R_4)= 0 $</p>
+            <p class="expression">$ V_2 - I_2 ⋅ (R_3 + R_4) - I_3 ⋅ (R_5 + R_6) = 0 $</p>
+          </div>
+          <h3>Rearranged, substituted:</h3>
+          <div class="flex">
+            <p class="expression">$ 14 ⋅ I_1 + 22 ⋅ I_2 = 7 $</p>
+            <p class="expression">$ - 22 ⋅ I_2 - 30 ⋅ I_3 = -9 $</p>
+          </div>
+          <h3>Current law:</h3>
+          <p class="expression">$ I_1 - I_2 + I_3 = 0 $</p>
+          <h3>Arranged into a matrix:</h3>
+          <p class="expression">
+            $ \begin{bmatrix} 14 & \hfill 22 & \hfill 0\\ \hfill 0 & -22 & -30 \\ \hfill 1 & \hfill -1 & \hfill 1 \end{bmatrix} ⋅ \begin{bmatrix} I_1 \\ I_2 \\ I_3
+            \end{bmatrix} = \begin{bmatrix} \hfill 7 \\ -9 \\ \hfill 0 \end{bmatrix} $
+          </p>
+          <h3>Solution (e.g. Cramer's rule):</h3>
+          <p class="expression" style="margin-bottom: 0.5rem">$ I_1 = 0.1196 \, [A] = 119.6 \, [mA] $</p>
+          <p class="expression" style="margin-bottom: 0.5rem">$ I_2 = 0.2421 \, [A] = 242.1 \, [mA] $</p>
+          <p class="expression">$ I_3 = 0.1225 \, [A] = 122.5 \, [mA] $</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="/js/dark.js"></script>
+  </body>
+</html>

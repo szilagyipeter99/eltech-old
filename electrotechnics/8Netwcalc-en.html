@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Network calculation: LCM, NPM - Electrotechnics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+  </head>
+
+  <body>
+    <h1>Network calculation</h1>
+    <div class="learning-content">
+      <h2>Loop current method</h2>
+      <p>
+        The goal is to have an imaginary loop current for every loop and then express all the real currents using these. As the number of variables is reduced, the loop
+        currents can be arranged in a lower order matrix, simplifying the calculations. Finally, the loop currents can be used to calculate the value of each real current.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <svg viewBox="0 0 54 32" class="flex-mright" style="max-width: 540px">
+          <image x="0" y="0" width="54" height="32" class="image-light" href="/electrotech/img/8Netwcalc-1-en.svg" />
+          <image x="0" y="0" width="54" height="32" class="image-dark" href="/electrotech/img/8Netwcalc-1-en-dark.svg" />
+        </svg>
+        <div class="label">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem">
+            <p>$ V_1 = 7 \, [V] $</p>
+            <p>$ R_3 = 10 \, [Ω] $</p>
+            <p>$ V_2 = 9 \, [V] $</p>
+            <p>$ R_4 = 12 \, [Ω] $</p>
+            <p>$ R_1 = 6 \, [Ω] $</p>
+            <p>$ R_5 = 14 \, [Ω] $</p>
+            <p>$ R_2 = 8 \, [Ω] $</p>
+            <p>$ R_6 = 16 \, [Ω] $</p>
+          </div>
+        </div>
+      </div>
+      <h3>Expressing currents using loop currents:</h3>
+      <div class="flex" style="align-items: baseline">
+        <p class="expression">$ I_1 = I_A $</p>
+        <p class="expression">$ I_2 = I_A - I_B $</p>
+        <p class="expression">$ I_3 = -I_B $</p>
+      </div>
+      <h3>Voltage laws:</h3>
+      <div class="flex">
+        <p class="expression">$ 14 ⋅ I_1 + 22 ⋅ I_2 = 7 $</p>
+        <p class="expression">$ - 22 ⋅ I_2 - 30 ⋅ I_3 = -9 $</p>
+      </div>
+      <h3>After inserting loop currents:</h3>
+      <div class="flex">
+        <p class="expression">$ 14 ⋅ I_A + 22 ⋅ (I_A - I_B) = 7 $</p>
+        <p class="expression">$ - 22 ⋅ (I_A - I_B) - 30 ⋅ ( - I_B) = -9 $</p>
+      </div>
+      <h3>Simplified and arranged into a matrix:</h3>
+      <p class="expression">
+        $ \begin{bmatrix} \hfill 36 & -22 \\ -22 & \hfill 52 \end{bmatrix} ⋅ \begin{bmatrix} I_A \\ I_B \end{bmatrix} = \begin{bmatrix} \hfill 7 \\ -9 \end{bmatrix} $
+      </p>
+      <h3>Solution (e.g. Cramer's rule):</h3>
+      <p class="expression" style="margin-bottom: 0.5rem">$ I_A = 0.1196 \, [A] = 119.6 \, [mA] $</p>
+      <p class="expression">$ I_B = - 0.1225 \, [A] = -122.5 \, [mA] $</p>
+
+      <p class="expression" style="margin-bottom: 0.5rem">$ I_1 = I_A = 119.6 \, [mA] $</p>
+      <p class="expression" style="margin-bottom: 0.5rem">$ I_2 = I_A - I_B = 242.1 \, [mA] $</p>
+      <p class="expression">$ I_3 = - I_B = 122.5 \, [mA] $</p>
+
+      <h2>Node potential method</h2>
+      <p>
+        The method consists of selecting a voltage point and a virtual earth point. In the current law, each current is the quotient of the voltages and resistances of the
+        given branch. The sign must be taken into account, since there are assumed current directions, but we know that physically current flows from a positive voltage point
+        to ground. If the current is contrary to this, then the voltage point has a negative sign. For the voltage sources, following the assumed current direction, if the
+        negative pole is first, the sign is positive, otherwise negative.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <svg viewBox="0 0 54 32" class="flex-mright" style="max-width: 540px">
+          <image x="0" y="0" width="54" height="32" class="image-light" href="/electrotech/img/8Netwcalc-2-en.svg" />
+          <image x="0" y="0" width="54" height="32" class="image-dark" href="/electrotech/img/8Netwcalc-2-en-dark.svg" />
+        </svg>
+        <div class="label">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem">
+            <p>$ V_1 = 7 \, [V] $</p>
+            <p>$ R_3 = 10 \, [Ω] $</p>
+            <p>$ V_2 = 9 \, [V] $</p>
+            <p>$ R_4 = 12 \, [Ω] $</p>
+            <p>$ R_1 = 6 \, [Ω] $</p>
+            <p>$ R_5 = 14 \, [Ω] $</p>
+            <p>$ R_2 = 8 \, [Ω] $</p>
+            <p>$ R_6 = 16 \, [Ω] $</p>
+          </div>
+        </div>
+      </div>
+      <h3>KCL and Ohm's law:</h3>
+      <div class="flex" style="align-items: baseline">
+        <p class="expression" style="padding-top: 2.35rem; padding-bottom: 2.35rem">$ I_1 - I_2 + I_3 = 0 $</p>
+        <p class="expression">$ I = \dfrac{V}{R} $</p>
+      </div>
+      <h3>Currents rewritten with Vx:</h3>
+      <div class="flex" style="align-items: baseline">
+        <p class="expression">$ I_1 = \dfrac{7 - V_x}{14} $</p>
+        <p class="expression">$ I_2 = \dfrac{V_x}{22} $</p>
+        <p class="expression">$ I_3 = \dfrac{9 - V_x}{30} $</p>
+      </div>
+      <h3>KCL extended with fractions:</h3>
+      <p class="expression" style="margin-bottom: 0.5rem">$ \left(\dfrac{7 - V_x}{14}\right) - \left(\dfrac{V_x}{22}\right) + \left(\dfrac{9 - V_x}{30}\right) = 0 $</p>
+      <p class="expression">$ V_x = 5.326 \, [V] $</p>
+      <h3>Currents calculated using Vx:</h3>
+      <p class="expression" style="margin-bottom: 0.5rem">$ I_1 = 0.1196 \, [A] = 119.6 \, [mA] $</p>
+      <p class="expression" style="margin-bottom: 0.5rem">$ I_2 = 0.2421 \, [A] = 242.1 \, [mA] $</p>
+      <p class="expression">$ I_3 = 0.1225 \, [A] = 122.5 \, [mA] $</p>
+    </div>
+
+    <script src="/js/dark.js"></script>
+  </body>
+</html>

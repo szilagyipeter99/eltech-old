@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>R,L,C behaviour in AC circuits - Electrotechnics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+    <style>
+      .plus-1,
+      .plus-2,
+      .plus-3 {
+        display: none;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>R,L,C behaviour in AC circuits</h1>
+    <div class="learning-content">
+      <h2>Resistor</h2>
+      <p>
+        Just as the magnitude of the current flowing through a resistor can be calculated using Ohm's law for DC, it can also be calculated for AC. Since the voltage is a
+        function now, the calculated current is also a function.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <svg viewBox="0 0 25 16" class="flex-mright" style="max-width: 250px">
+          <image x="0" y="0" width="25" height="16" class="image-light" href="/electrotech/img/12Acintro-1-en.svg" />
+          <image x="0" y="0" width="25" height="16" class="image-dark" href="/electrotech/img/12Acintro-1-en-dark.svg" />
+        </svg>
+        <div>
+          <h3 style="margin-top: 0">Calculating the current:</h3>
+          <p class="expression">$ I(t) = \dfrac{V(t)}{R} $</p>
+        </div>
+      </div>
+      <h3 style="margin-top: 0">Connected voltage:</h3>
+      <p class="expression">$ V(t) = V_{p} ⋅ sin(\omega ⋅ t) $</p>
+      <h3>After insertion:</h3>
+      <div class="flex" style="align-items: baseline">
+        <p class="expression">$ I(t) = \dfrac{V_{p}}{R} ⋅ sin(\omega ⋅ t) $</p>
+        <p class="expression">$ I_{p} = \dfrac{V_{p}}{R} $</p>
+      </div>
+      <h3>The function of current:</h3>
+      <p class="expression">$ I(t) = I_{p} ⋅ sin(\omega ⋅ t) $</p>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <button onclick="showPow1()">?</button>
+        <svg viewBox="0 0 45 28" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="28" class="image-light" href="/electrotech/img/13Acrlc-1.svg" />
+          <image x="0" y="0" width="45" height="28" class="image-dark" href="/electrotech/img/13Acrlc-1-dark.svg" />
+          <image x="0" y="0" width="45" height="28" class="image-light plus-1" href="/electrotech/img/13Acrlc-1-plus-en.svg" />
+          <image x="0" y="0" width="45" height="28" class="image-dark plus-1" href="/electrotech/img/13Acrlc-1-plus-en-dark.svg" />
+        </svg>
+      </div>
+      <h2>Inductor</h2>
+      <p>
+        Since the voltage of the coil gets higher with a change in current, its voltage is highest when the change in current (its derivative) is greatest. This results in a
+        phase difference between voltage and current functions.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <svg viewBox="0 0 25 16" class="flex-mright" style="max-width: 250px">
+          <image x="0" y="0" width="25" height="16" class="image-light" href="/electrotech/img/13Acrlc-2-en.svg" />
+          <image x="0" y="0" width="25" height="16" class="image-dark" href="/electrotech/img/13Acrlc-2-en-dark.svg" />
+        </svg>
+        <div>
+          <h3 style="margin-top: 0">Calculating the current:</h3>
+          <p class="expression">$ I(t) = \dfrac{1}{L} ⋅ \displaystyle\int V(t) \, \,dt $</p>
+        </div>
+      </div>
+      <h3 style="margin-top: 0">Connected voltage:</h3>
+      <p class="expression">$ V(t) = V_{p} ⋅ sin(\omega ⋅ t) $</p>
+      <h3>After insertion:</h3>
+      <p class="expression" style="margin-bottom: 0.5rem">$ I(t) = \dfrac{1}{L} ⋅ \displaystyle\int V_{p} ⋅ sin(\omega ⋅ t) \, \,dt $</p>
+      <p class="expression" style="margin-bottom: 0.5rem">$ I(t) = \dfrac{V_{p} ⋅ \omega}{L} ⋅ (-cos(\omega ⋅ t)) $</p>
+      <div class="flex">
+        <p class="expression" style="margin-bottom: 0.5rem">$ I(t) = \dfrac{V_{p} ⋅ \omega}{L} ⋅ sin(\omega ⋅ t - 90°) $</p>
+        <p class="expression">$ I_{p} = \dfrac{V_{p} ⋅ \omega}{L} $</p>
+      </div>
+      <h3>The function of current:</h3>
+      <p class="expression">$ I(t) = I_{p} ⋅ sin(\omega ⋅ t - 90°) $</p>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <button onclick="showPow2()">?</button>
+        <svg viewBox="0 0 51 33" class="flex-mright" style="max-width: 340px">
+          <image x="0" y="0" width="51" height="33" class="image-light" href="/electrotech/img/13Acrlc-3.svg" />
+          <image x="0" y="0" width="51" height="33" class="image-dark" href="/electrotech/img/13Acrlc-3-dark.svg" />
+          <image x="0" y="0" width="51" height="33" class="image-light plus-2" href="/electrotech/img/13Acrlc-3-plus-en.svg" />
+          <image x="0" y="0" width="51" height="33" class="image-dark plus-2" href="/electrotech/img/13Acrlc-3-plus-en-dark.svg" />
+        </svg>
+        <p class="label" style="max-width: 375px">
+          The phase difference between current and voltage is -90°, so in AC, the current in a coil is <b>late</b> compared to the voltage.
+        </p>
+      </div>
+      <h2>Capacitor</h2>
+      <p>
+        The capacitor current gets higher when the voltage changes. The current is at its highest when the voltage changes the most, so there is a phase difference between
+        voltage and current in a capacitor, as well.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <svg viewBox="0 0 25 16" class="flex-mright" style="max-width: 250px">
+          <image x="0" y="0" width="25" height="16" class="image-light" href="/electrotech/img/13Acrlc-4-en.svg" />
+          <image x="0" y="0" width="25" height="16" class="image-dark" href="/electrotech/img/13Acrlc-4-en-dark.svg" />
+        </svg>
+        <div>
+          <h3 style="margin-top: 0">Calculating the current:</h3>
+          <p class="expression">$ I(t) = C ⋅ \dfrac{dV(t)}{dt} $</p>
+        </div>
+      </div>
+      <h3 style="margin-top: 0">Connected voltage:</h3>
+      <p class="expression">$ V(t) = V_{p} ⋅ sin(\omega ⋅ t) $</p>
+      <h3>After insertion:</h3>
+      <p class="expression" style="margin-bottom: 0.5rem">$ I(t) = C ⋅ \dfrac{d(V_{p} ⋅ sin(\omega ⋅ t))}{dt} $</p>
+      <p class="expression" style="margin-bottom: 0.5rem">$ I(t) = C ⋅ V_{p} ⋅ \omega ⋅ cos(\omega ⋅ t) $</p>
+      <div class="flex">
+        <p class="expression" style="margin-bottom: 0.5rem">$ I(t) = C ⋅ V_{p} ⋅ \omega ⋅ sin(\omega ⋅ t + 90°) $</p>
+        <p class="expression">$ I_{p} = C ⋅ V_{p} ⋅ \omega $</p>
+      </div>
+      <h3>The function of current:</h3>
+      <p class="expression">$ I(t) = I_{p} ⋅ sin(\omega ⋅ t + 90°) $</p>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <button onclick="showPow3()">?</button>
+        <svg viewBox="0 0 51 33" class="flex-mright" style="max-width: 340px">
+          <image x="0" y="0" width="51" height="33" class="image-light" href="/electrotech/img/13Acrlc-5.svg" />
+          <image x="0" y="0" width="51" height="33" class="image-dark" href="/electrotech/img/13Acrlc-5-dark.svg" />
+          <image x="0" y="0" width="51" height="33" class="image-light plus-3" href="/electrotech/img/13Acrlc-3-plus-en.svg" />
+          <image x="0" y="0" width="51" height="33" class="image-dark plus-3" href="/electrotech/img/13Acrlc-3-plus-en-dark.svg" />
+        </svg>
+        <p class="label" style="max-width: 375px">
+          The phase difference between current and voltage is -90°, so in AC, the current in a coil is <b>early</b> compared to the voltage.
+        </p>
+      </div>
+    </div>
+  </body>
+
+  <script>
+    let p1 = false;
+    let p2 = false;
+    let p3 = false;
+    const showPow1 = () => {
+      arr = document.querySelectorAll(".plus-1");
+      arr.forEach((element) => {
+        element.style.display = p1 ? "none" : "block";
+      });
+      p1 = !p1;
+    };
+    const showPow2 = () => {
+      arr = document.querySelectorAll(".plus-2");
+      arr.forEach((element) => {
+        element.style.display = p2 ? "none" : "block";
+      });
+      p2 = !p2;
+    };
+    const showPow3 = () => {
+      arr = document.querySelectorAll(".plus-3");
+      arr.forEach((element) => {
+        element.style.display = p3 ? "none" : "block";
+      });
+      p3 = !p3;
+    };
+  </script>
+  <script src="/js/dark.js"></script>
+</html>

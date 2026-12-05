@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Filtering basics - Electrotechnics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+  </head>
+
+  <body>
+    <h1>Filtering basics</h1>
+    <div class="learning-content">
+      <h2>Summing of signals</h2>
+      <p>
+        A new signal is formed by summing two signals of different frequencies. The low frequency signal may be the data that should have been obtained, but the high frequency
+        signal, as noise, has altered the measurement.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <svg viewBox="0 0 36 29" class="flex-mright" style="max-width: 240px">
+          <image x="0" y="0" width="36" height="28" href="/electrotech/img/17Filters-1.svg" />
+        </svg>
+        <svg viewBox="0 0 45 28" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="28" class="image-light" href="/electrotech/img/17Filters-2-en.svg" />
+          <image x="0" y="0" width="45" height="28" class="image-dark" href="/electrotech/img/17Filters-2-en-dark.svg" />
+        </svg>
+      </div>
+      <p>
+        By summing several signals of different frequencies, complex waveforms can be created. Whether it's speech, music or the sound produced by any object, lots of
+        frequencies make up the sound. But it is not only in sound engineering where the analysis of different frequencies in waveforms are important, as medical diagnostics,
+        meteorology and countless other scientific fields work with such data.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <svg viewBox="0 0 36 52" class="flex-mright" style="max-width: 240px">
+          <image x="0" y="0" width="36" height="52" href="/electrotech/img/17Filters-3.svg" />
+        </svg>
+        <svg viewBox="0 0 45 34" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="34" class="image-light" href="/electrotech/img/17Filters-4-en.svg" />
+          <image x="0" y="0" width="45" height="34" class="image-dark" href="/electrotech/img/17Filters-4-en-dark.svg" />
+        </svg>
+      </div>
+      <h2>Filtering frequencies</h2>
+      <p>
+        The goal of filtering is to remove unwanted frequencies from signals. Instead of removing a single frequency, filters are only able to filter ranges. The task may be
+        to remove all frequencies greater or less than a specific frequency, or to remove and retain only one range, called a band in this context.
+      </p>
+      <svg viewBox="0 0 90 34" style="max-width: 600px; margin: 2rem auto">
+        <image x="0" y="0" width="90" height="34" class="image-light" href="/electrotech/img/17Filters-5.svg" />
+        <image x="0" y="0" width="90" height="34" class="image-dark" href="/electrotech/img/17Filters-5-dark.svg" />
+      </svg>
+      <h2>Decibel scale</h2>
+      <p>
+        The output signal of a filter is usually measured on the Decibel scale, as it allows the comparison of high and low values on the same scale, which in this case is the
+        ratio of the output to input power or voltage.
+      </p>
+      <h3>Formula:</h3>
+      <p class="expression" style="margin-bottom: 0.5rem">$ [dB] = 10 ⋅ lg \left(\dfrac{P_{out}}{P_{in}} \right) $</p>
+      <p class="expression">$ [dB] = 20 ⋅ lg \left(\dfrac{V_{out}}{V_{in}} \right) $</p>
+      <h2>Bode plot</h2>
+      <p>
+        A useful tool for evaluating filters is the Bode plot, which consists of two sub-diagrams. The horizontal axis in both diagrams is the frequency on a logarithmic
+        scale, the vertical axes are different. On the top the output signal in decibels is plotted, below it is the phase angle in degrees.
+      </p>
+      <svg viewBox="0 0 45 42" style="max-width: 300px; margin: 2rem auto">
+        <image x="0" y="0" width="45" height="42" class="image-light" href="/electrotech/img/17Filters-6.svg" />
+        <image x="0" y="0" width="45" height="42" class="image-dark" href="/electrotech/img/17Filters-6-dark.svg" />
+      </svg>
+    </div>
+
+    <script src="/js/dark.js"></script>
+  </body>
+</html>

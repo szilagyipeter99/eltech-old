@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Three-phase systems - Electrotechnics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+  </head>
+
+  <body>
+    <h1>Three-phase systems</h1>
+    <div class="learning-content">
+      <h2>Relationship between phases</h2>
+      <p>
+        A single-phase system uses a single sine wave. Three-phase systems use three similar signals 120 degrees apart, which is also third of a period. Sockets where our
+        everyday devices are plugged into are single-phase, but some industrial equipment requires a three-phase source to operate because of its high power.
+      </p>
+      <svg viewBox="0 0 55 29" style="max-width: 370px; margin: 2rem auto">
+        <image x="0" y="0" width="55" height="29" class="image-light" href="/electrotech/img/16Threephase-1-en.svg" />
+        <image x="0" y="0" width="55" height="29" class="image-dark" href="/electrotech/img/16Threephase-1-en-dark.svg" />
+      </svg>
+      <p>
+        In the voltage functions, the peak voltage is 325V (230V RMS) and the angular frequency is 314, since the frequency in Europe is 50Hz. The initial phase angles
+        distinguish the phase voltages (V<sub>L</sub>) from each other.
+      </p>
+      <p class="expression" style="margin-bottom: 0.5rem">$ V_{L1} = 325 ⋅ sin(314 ⋅ t) $</p>
+      <p class="expression" style="margin-bottom: 0.5rem">$ V_{L2} = 325 ⋅ sin(314 ⋅ t - 120°) $</p>
+      <p class="expression">$ V_{L3} = 325 ⋅ sin(314 ⋅ t - 240°) $</p>
+      <h2>Voltage: 230V and 400V</h2>
+      <p>
+        The voltage measured between one of the phases and the neutral line is called the phase voltage, whose RMS voltage is 230V, while the voltage measured between the
+        phases is the line voltage, with a 400V RMS value.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <svg viewBox="0 0 38 24" class="flex-mright" style="max-width: 380px">
+          <image x="0" y="0" width="38" height="24" class="image-light" href="/electrotech/img/16Threephase-2.svg" />
+          <image x="0" y="0" width="38" height="24" class="image-dark" href="/electrotech/img/16Threephase-2-dark.svg" />
+        </svg>
+        <div class="label">
+          <p style="margin-bottom: 0.5rem"><b>A:</b> Three-phase consumer $ (400 V) $</p>
+          <p><b>B-D:</b> Single-phase consumers $ (230 V) $</p>
+        </div>
+      </div>
+      <h3>Voltage between phases (line voltage):</h3>
+      <p class="expression" style="margin-bottom: 0.5rem">$ V_{L1} - V_{L2} = (325 \, \angle \, 0°) - (325 \, \angle -120°) $</p>
+      <p class="expression">$ V_{L1 - L2} = 325 ⋅ \sqrt{3} \, \angle -30° $</p>
+      <h3>Effective line voltage:</h3>
+      <p class="expression">$ 230 ⋅ \sqrt{3} \approx 400 [V] $</p>
+      <h2>Usage</h2>
+      <p>
+        Electricity is generated and transmitted in three phases, but its main use is industrial. Nowadays, however, it is also used in the residential sector, with the spread
+        of photovoltaic systems and the high-power consumers (electric heating, kitchen hobs, wall chargers for electric cars) that can no longer be served by a single phase.
+        In these cases all three phases are brought into the property instead of just one.
+      </p>
+      <h2>Star and Delta connections</h2>
+      <p>
+        The two terms relate to the operation of three-phase electric motors. In star connection, the three phases meet at a common point, whereas in delta connection, the
+        three windings of the motor are connected in a triangular shape, with no common point. The star allows for a softer motor start and the delta allows the motor to
+        operate at higher power. When a high starting current can be dangerous for a motor, star-delta switching is used. After starting, they switch to delta connection at
+        about 70-80% speed.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto">
+        <svg viewBox="0 0 33 30" class="flex-mright" style="max-width: 330px">
+          <image x="0" y="0" width="33" height="30" class="image-light" href="/electrotech/img/16Threephase-3.svg" />
+          <image x="0" y="0" width="33" height="30" class="image-dark" href="/electrotech/img/16Threephase-3-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 23 27" style="max-width: 230px">
+          <image x="0" y="0" width="23" height="27" class="image-light" href="/electrotech/img/16Threephase-4.svg" />
+          <image x="0" y="0" width="23" height="27" class="image-dark" href="/electrotech/img/16Threephase-4-dark.svg" />
+        </svg>
+      </div>
+    </div>
+
+    <script src="/js/dark.js"></script>
+  </body>
+</html>

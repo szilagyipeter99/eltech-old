@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parts of a circuit - Electrotechnics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+  </head>
+
+  <body>
+    <h1>Parts of a circuit</h1>
+    <div class="learning-content">
+      <h2>Concepts</h2>
+      <p>
+        A circuit can consist of thousands of components, but the most important ones are the voltage or current source, the consumers and the wires connecting them. In the
+        case of PCBs, the "wires" are called traces. Where a wire connects to another wire, it is a <b>node</b> (or junction), direct paths between nodes are <b>branches</b>,
+        and when starting from a point the same point can be reached through multiple branches, it is a <b>loop</b>.
+      </p>
+      <svg viewBox="0 0 42 30" style="max-width: 525px; margin: 2rem auto 0">
+        <image x="0" y="0" width="42" height="30" class="image-light" href="/electrotech/img/3Circuit-1.svg" />
+        <image x="0" y="0" width="42" height="30" class="image-dark" href="/electrotech/img/3Circuit-1-dark.svg" />
+      </svg>
+      <h2>Standard drawing</h2>
+      <p>
+        The diagram below shows a circuit with a voltage source and two parallel resistors. It is important that the branches are horizontal and vertical lines and the nodes
+        are marked by clearly visible dots. There are many ways to draw the voltage sources, including a separate way for the cells of a battery.
+      </p>
+      <div class="flex" style="margin-top: 2rem">
+        <div class="flex" style="align-items: center; line-height: 2rem; margin-right: 2rem">
+          <button onclick="animateNodes()">?</button>
+          <p>Node</p>
+        </div>
+        <div class="flex" style="align-items: center; line-height: 2rem; margin-right: 2rem">
+          <button onclick="animateBranches(branchCounter)">?</button>
+          <p>Branch</p>
+        </div>
+        <div class="flex" style="align-items: center; line-height: 2rem">
+          <button onclick="animateLoops(loopCounter)">?</button>
+          <p>Loop</p>
+        </div>
+      </div>
+      <div class="flex flex-center" style="align-items: center; margin-top: 2rem">
+        <svg viewBox="0 0 37 22" id="standardCircuit" class="flex-mright" style="max-width: 370px">
+          <image x="0" y="0" width="37" height="22" class="image-light" href="/electrotech/img/3Circuit-2-en.svg" />
+          <image x="0" y="0" width="37" height="22" class="image-dark" href="/electrotech/img/3Circuit-2-en-dark.svg" />
+          <circle r="0.5" fill="#DC2626" stroke-width="0" style="visibility: hidden">
+            <animateMotion dur="3s" begin="indefinite" fill="freeze" path="M 22 21 11 21 11 1 22 1" calcMode="spline" keySplines="0.2 0.4 0.4 1" keyTimes="0;1" />
+            <animateMotion dur="3s" begin="indefinite" fill="freeze" path="M 22 1 22 21" calcMode="spline" keySplines="0.2 0.4 0.4 1" keyTimes="0;1" />
+            <animateMotion dur="3s" begin="indefinite" fill="freeze" path="M 22 1 31 1 31 21 22 21" calcMode="spline" keySplines="0.2 0.4 0.4 1" keyTimes="0;1" />
+          </circle>
+          <circle r="0.5" fill="#DC2626" stroke-width="0" style="visibility: hidden">
+            <animateMotion dur="3s" begin="indefinite" fill="freeze" path="M 22 1 22 21 11 21 11 1 z" calcMode="spline" keySplines="0.2 0.4 0.4 1" keyTimes="0;1" />
+            <animateMotion dur="3s" begin="indefinite" fill="freeze" path="M 22 1 31 1 31 21 22 21 z" calcMode="spline" keySplines="0.2 0.4 0.4 1" keyTimes="0;1" />
+            <animateMotion dur="3s" begin="indefinite" fill="freeze" path="M 22 1 31 1 31 21 11 21 11 1 z" calcMode="spline" keySplines="0.2 0.4 0.4 1" keyTimes="0;1" />
+          </circle>
+          <circle cx="22" cy="1" r="0.5" fill="black" stroke-width="0" class="image-light">
+            <animate attributeName="r" dur="1.5s" begin="indefinite" calcMode="spline" keySplines="0.2 0.4 0.4 1;0.2 0.4 0.4 1" values="0.5;1;0.5" />
+          </circle>
+          <circle cx="22" cy="21" r="0.5" fill="black" stroke-width="0" class="image-light">
+            <animate attributeName="r" dur="1.5s" begin="indefinite" calcMode="spline" keySplines="0.2 0.4 0.4 1;0.2 0.4 0.4 1" values="0.5;1;0.5" />
+          </circle>
+          <circle cx="22" cy="1" r="0.5" fill="#d4d4d4" stroke-width="0" class="image-dark">
+            <animate attributeName="r" dur="1.5s" begin="indefinite" calcMode="spline" keySplines="0.2 0.4 0.4 1;0.2 0.4 0.4 1" values="0.5;1;0.5" />
+          </circle>
+          <circle cx="22" cy="21" r="0.5" fill="#d4d4d4" stroke-width="0" class="image-dark">
+            <animate attributeName="r" dur="1.5s" begin="indefinite" calcMode="spline" keySplines="0.2 0.4 0.4 1;0.2 0.4 0.4 1" values="0.5;1;0.5" />
+          </circle>
+        </svg>
+        <svg viewBox="0 0 35 16" style="max-width: 350px">
+          <image x="0" y="0" width="35" height="16" class="image-light" href="/electrotech/img/3Circuit-3.svg" />
+          <image x="0" y="0" width="35" height="16" class="image-dark" href="/electrotech/img/3Circuit-3-dark.svg" />
+        </svg>
+      </div>
+
+      <h2>Other symbols:</h2>
+      <div class="flex">
+        <div class="flex" style="align-items: center">
+          <p style="margin-right: 1rem">Ammeter</p>
+          <svg viewBox="0 0 10 4" style="max-width: 100px; margin-right: 2rem">
+            <image x="0" y="0" width="10" height="4" class="image-light" href="/electrotech/img/3Circuit-4.svg" />
+            <image x="0" y="0" width="10" height="4" class="image-dark" href="/electrotech/img/3Circuit-4-dark.svg" />
+          </svg>
+        </div>
+        <div class="flex" style="align-items: center">
+          <p style="margin-right: 1rem">Voltmeter</p>
+          <svg viewBox="0 0 10 4" style="max-width: 100px; margin-right: 2rem">
+            <image x="0" y="0" width="10" height="4" class="image-light" href="/electrotech/img/3Circuit-5.svg" />
+            <image x="0" y="0" width="10" height="4" class="image-dark" href="/electrotech/img/3Circuit-5-dark.svg" />
+          </svg>
+        </div>
+        <div class="flex" style="align-items: center">
+          <p style="margin-right: 1rem">Fuse</p>
+          <svg viewBox="0 0 10 4" style="max-width: 100px">
+            <image x="0" y="0" width="10" height="4" class="image-light" href="/electrotech/img/3Circuit-6.svg" />
+            <image x="0" y="0" width="10" height="4" class="image-dark" href="/electrotech/img/3Circuit-6-dark.svg" />
+          </svg>
+        </div>
+      </div>
+      <h2>Clarifying directions</h2>
+      <p>
+        Charges move from the negative pole to the positive pole. The direction of the current, on the other hand, is reversed, from the positive to the negative pole.
+        Calculations and circuit design both follow this rule.
+      </p>
+      <div class="flex flex-center" style="margin-top: 2rem">
+        <svg viewBox="0 0 26 18" class="flex-mright" style="max-width: 260px">
+          <image x="0" y="0" width="26" height="16" class="image-light" href="/electrotech/img/3Circuit-7-en.svg" />
+          <image x="0" y="0" width="26" height="16" class="image-dark" href="/electrotech/img/3Circuit-7-en-dark.svg" />
+          <circle r="0.4" fill="#0284C7" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 10 1 10 15 21 15 21 1 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#0284C7" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 15 1 10 1 10 15 21 15 21 1 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#0284C7" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 20 1 10 1 10 15 21 15 21 1 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#0284C7" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 21 5 21 1 10 1 10 15 21 15 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#0284C7" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 21 10 21 1 10 1 10 15 21 15 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#0284C7" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 21 15 21 1 10 1 10 15 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#0284C7" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 16 15 21 15 21 1 10 1 10 15 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#0284C7" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 11 15 21 15 21 1 10 1 10 15 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#0284C7" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 10 11 10 15 21 15 21 1 10 1 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#0284C7" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 10 6 10 15 21 15 21 1 10 1 z"></animateMotion>
+          </circle>
+        </svg>
+        <svg viewBox="0 0 26 21" style="max-width: 260px">
+          <image x="0" y="0" width="26" height="21" class="image-light" href="/electrotech/img/3Circuit-8-en.svg" />
+          <image x="0" y="0" width="26" height="21" class="image-dark" href="/electrotech/img/3Circuit-8-en-dark.svg" />
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 10 1 21 1 21 15 10 15 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 15 1 21 1 21 15 10 15 10 1 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 20 1 21 1 21 15 10 15 10 1 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 21 5 21 15 10 15 10 1 21 1 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 21 10 21 15 10 15 10 1 21 1 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 21 15 10 15 10 1 21 1 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 16 15 10 15 10 1 21 1 21 15 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 11 15 10 15 10 1 21 1 21 15 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 10 11 10 1 21 1 21 15 10 15 z"></animateMotion>
+          </circle>
+          <circle r="0.4" fill="#65A30D" stroke="none">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M 10 6 L 10 1 L 21 1 L 21 15 L 10 15 z"></animateMotion>
+          </circle>
+        </svg>
+      </div>
+    </div>
+  </body>
+
+  <script>
+    const circuit = document.getElementById("standardCircuit");
+    let branchCounter = 0;
+    let loopCounter = 0;
+    const animateNodes = () => {
+      circuit.getElementsByTagName("animate")[0].beginElement();
+      circuit.getElementsByTagName("animate")[1].beginElement();
+      circuit.getElementsByTagName("animate")[2].beginElement();
+      circuit.getElementsByTagName("animate")[3].beginElement();
+    };
+    const animateBranches = (x) => {
+      circuit.getElementsByTagName("circle")[0].style.visibility = "visible";
+      circuit.getElementsByTagName("animateMotion")[x].beginElement();
+      branchCounter == 2 ? (branchCounter = 0) : branchCounter++;
+    };
+    const animateLoops = (x) => {
+      circuit.getElementsByTagName("circle")[1].style.visibility = "visible";
+      circuit.getElementsByTagName("animateMotion")[x + 3].beginElement();
+      loopCounter == 2 ? (loopCounter = 0) : loopCounter++;
+    };
+  </script>
+  <script src="/js/dark.js"></script>
+</html>

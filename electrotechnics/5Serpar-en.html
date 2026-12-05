@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connection methods - Electrotechnics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+  </head>
+
+  <body>
+    <h1>Connection methods</h1>
+    <div class="learning-content">
+      <h2>Series connection</h2>
+      <p>
+        Current has only one path where it can travel through the components one after the other. There is no junction between components. In our body pulmonary and systemic
+        circles are connected in series.
+      </p>
+      <svg viewBox="0 0 44 26" style="max-width: 440px; margin: 2rem auto">
+        <image x="0" y="0" width="44" height="26" class="image-light" href="/electrotech/img/5Serpar-1-en.svg" />
+        <image x="0" y="0" width="44" height="26" class="image-dark" href="/electrotech/img/5Serpar-1-en-dark.svg" />
+      </svg>
+      <div class="flex flex-center" style="align-items: baseline">
+        <p class="expression">$ V = V_1 + V_2 + V_3 $</p>
+        <p class="expression">$ I = I_1 = I_2 = I_3 $</p>
+        <p class="expression">$ R = R_1 + R_2 + R_3 $</p>
+      </div>
+      <h2>Parallel connection</h2>
+      <p>
+        Current has multiple paths to go from one junction to another passing through multiple branches and components at the same time in a circuit. In our body the internal
+        organs are connected in parallel.
+      </p>
+      <div class="flex flex-center" style="gap: 1rem; margin-top: 2rem; margin-bottom: 2rem; align-items: center">
+        <svg viewBox="0 0 32 28" style="max-width: 320px">
+          <image x="0" y="0" width="32" height="28" class="image-light" href="/electrotech/img/5Serpar-2-en.svg" />
+          <image x="0" y="0" width="32" height="28" class="image-dark" href="/electrotech/img/5Serpar-2-en-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 32 14" style="max-width: 320px">
+          <image x="0" y="0" width="32" height="14" class="image-light" href="/electrotech/img/5Serpar-3-en.svg" />
+          <image x="0" y="0" width="32" height="14" class="image-dark" href="/electrotech/img/5Serpar-3-en-dark.svg" />
+        </svg>
+      </div>
+      <div class="flex flex-center" style="align-items: baseline">
+        <p class="expression" style="padding-top: 2.4rem; padding-bottom: 2.6rem">$ V = V_1 = V_2 = V_3 $</p>
+        <p class="expression" style="padding-top: 2.4rem; padding-bottom: 2.6rem">$ I = I_1 + I_2 + I_3 $</p>
+        <p class="expression">$ \dfrac{1}{R} = \dfrac{1}{R_1} + \dfrac{1}{R_2} + \dfrac{1}{R_3} $</p>
+      </div>
+      <h2>Replus operation</h2>
+      <p>
+        In the case of a parallel connection, the reciprocal of the resultant is equal to the sum of the reciprocals of the resistances, which is more simply expressed in the
+        following form for three parallel resistors:
+      </p>
+      <p class="expression" style="margin-bottom: 2rem">$ R_{total} = R_1 \times R_2 \times R_3 $</p>
+      <p>
+        If only two resistors are connected in parallel, the simplification of reciprocals gives an easy-to-remember formula. It is important to know that the resultant of
+        parallel resistors is always less than each resistor, and that the resultant of two resistors of the same value is exactly half their value.
+      </p>
+      <p class="expression">$ R_1 \times R_2 = \dfrac{R_1 ⋅ R_2}{R_1 + R_2} $</p>
+      <p></p>
+      <h2>Resultant of capacitors and inductors</h2>
+      <p>
+        The capacitance of capacitors is calculated opposite to resistors. In series connection, the replus operation is applied to the capacitances, and in parallel
+        connection, they are simply summed.
+      </p>
+      <p>
+        The resultant of the inductances of coils is summed like the resultant of resistors in series connection, and the use of the replus operation is neccessary in parallel
+        connection.
+      </p>
+    </div>
+
+    <script src="/js/dark.js"></script>
+  </body>
+</html>

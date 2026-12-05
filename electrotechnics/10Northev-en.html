@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Norton and Thevenin theorems - Electrotechnics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+  </head>
+
+  <body>
+    <h1>Norton and Thevenin theorems</h1>
+    <div class="learning-content">
+      <h2>Norton theorem</h2>
+      <p>
+        Any electric circuit that contains only resistors, current generators or voltage generators can be replaced by a practical current generator at any two chosen points,
+        thus simplifying the network for further calculations.
+      </p>
+      <div class="flex flex-center" style="align-items: flex-end; margin-top: 2rem">
+        <svg viewBox="0 0 56 28" class="flex-mright" style="max-width: 560px">
+          <image x="0" y="0" width="56" height="28" class="image-light" href="/electrotech/img/10Northev-1-en.svg" />
+          <image x="0" y="0" width="56" height="28" class="image-dark" href="/electrotech/img/10Northev-1-en-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 25 24" style="max-width: 250px">
+          <image x="0" y="0" width="25" height="24" class="image-light" href="/electrotech/img/10Northev-2.svg" />
+          <image x="0" y="0" width="25" height="24" class="image-dark" href="/electrotech/img/10Northev-2-dark.svg" />
+        </svg>
+      </div>
+      <h2>Thevenin theorem</h2>
+      <p>
+        Any electric circuit that contains only resistors, current generators or voltage generators can be replaced by a practical voltage generator at any two chosen points,
+        thus simplifying the network for further calculations.
+      </p>
+      <div class="flex flex-center" style="align-items: flex-end; margin-top: 2rem">
+        <svg viewBox="0 0 56 28" class="flex-mright" style="max-width: 560px">
+          <image x="0" y="0" width="56" height="28" class="image-light" href="/electrotech/img/10Northev-1-en.svg" />
+          <image x="0" y="0" width="56" height="28" class="image-dark" href="/electrotech/img/10Northev-1-en-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 25 24" style="max-width: 250px">
+          <image x="0" y="0" width="25" height="24" class="image-light" href="/electrotech/img/10Northev-3-en.svg" />
+          <image x="0" y="0" width="25" height="24" class="image-dark" href="/electrotech/img/10Northev-3-en-dark.svg" />
+        </svg>
+      </div>
+      <h2>Why substitute?</h2>
+      <p style="margin: 0">
+        The equivalent circuit connected the same load resistor has the same values for voltage, current and power. With a single practical generator instead of a complex
+        circuit, further calculations are much simpler.
+      </p>
+      <h2>Substitution steps</h2>
+
+      <h3>1. Replacement of generators and resultant resistance</h3>
+      <p>
+        All voltage generators are replaced by a short circuit and the current generators by an open circuit, and then the resultant resistance is calculated from the two
+        points. This is the Norton or Thevenin resistance.
+      </p>
+      <svg viewBox="0 0 42 16" style="max-width: 420px">
+        <image x="0" y="0" width="42" height="16" class="image-light" href="/electrotech/img/10Northev-4.svg" />
+        <image x="0" y="0" width="42" height="16" class="image-dark" href="/electrotech/img/10Northev-4-dark.svg" />
+      </svg>
+      <h3 style="margin-top: 0">2. Determining the voltage between the points</h3>
+      <p>
+        The output voltage can be calculated, for example, using the voltage divider formula, or by any other method. It needs to determined what voltage a voltmeter would
+        show if placed between the two points in the circuit.
+      </p>
+      <h3>3. Calculation of the Norton current</h3>
+      <p>Knowing the voltage and resistance, the current is easy to calculate.</p>
+      <p class="expression">$ I_n = \dfrac{V_{th}}{R_n} $</p>
+      <h2>Example task 1</h2>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <svg viewBox="0 0 40 28" class="flex-mright" style="max-width: 400px">
+          <image x="0" y="0" width="40" height="28" class="image-light" href="/electrotech/img/10Northev-5-en.svg" />
+          <image x="0" y="0" width="40" height="28" class="image-dark" href="/electrotech/img/10Northev-5-en-dark.svg" />
+        </svg>
+        <div class="label">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem">
+            <p>$ V_1 = 10 \, [V] $</p>
+            <p>$ R_3 = 16 \, [Ω] $</p>
+            <p>$ R_1 = 12 \, [Ω] $</p>
+            <p>$ R_4 = 18 \, [Ω] $</p>
+            <p>$ R_2 = 14 \, [Ω] $</p>
+          </div>
+        </div>
+      </div>
+      <h3>Solution:</h3>
+      <p>
+        Following the steps above, first calculate the resultant resistance between the two points without the voltage source, then calculate the output voltage in the
+        original circuit, and finally calculate the Norton current.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <svg viewBox="0 0 35 28" class="flex-mright" style="max-width: 350px">
+          <image x="0" y="0" width="35" height="28" class="image-light" href="/electrotech/img/10Northev-6.svg" />
+          <image x="0" y="0" width="35" height="28" class="image-dark" href="/electrotech/img/10Northev-6-dark.svg" />
+        </svg>
+        <div>
+          <p class="expression" style="margin-bottom: 0.5rem">$ R_{AB} = (R_1 + R_2) \times (R_3 + R_4) $</p>
+          <p class="expression">$ R_{AB} = R_{th} = R_n = 14.73 \, [Ω] $</p>
+        </div>
+      </div>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <svg viewBox="0 0 38 28" class="flex-mright" style="max-width: 380px">
+          <image x="0" y="0" width="38" height="28" class="image-light" href="/electrotech/img/10Northev-7-en.svg" />
+          <image x="0" y="0" width="38" height="28" class="image-dark" href="/electrotech/img/10Northev-7-en-dark.svg" />
+        </svg>
+        <div>
+          <p class="expression" style="margin-bottom: 0.5rem">$ V_{out} = V_1 ⋅ \dfrac{R_3 + R_4}{R_1 + R_2 + R_3 + R_4 } $</p>
+          <p class="expression" style="margin-bottom: 0.5rem">$ V_{out} = V_{th} = 5.667 \, [V] $</p>
+          <p class="expression">$ I_{n} = \dfrac{V_{th}}{R_n} = 0.385 \, [A] $</p>
+        </div>
+      </div>
+      <h3>Results:</h3>
+      <div class="flex" style="align-items: baseline">
+        <p class="expression">$ V_{th} = 5.667 \, [V] $</p>
+        <p class="expression">$ R_{th} = 14.73 \, [Ω] $</p>
+        <p class="expression">$ I_n = 0.385 \, [A] $</p>
+        <p class="expression">$ R_n = 14.73 \, [Ω] $</p>
+      </div>
+      <h2>Example task 2</h2>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <svg viewBox="0 0 47 28" class="flex-mright" style="max-width: 470px">
+          <image x="0" y="0" width="47" height="28" class="image-light" href="/electrotech/img/10Northev-8-en.svg" />
+          <image x="0" y="0" width="47" height="28" class="image-dark" href="/electrotech/img/10Northev-8-en-dark.svg" />
+        </svg>
+        <div class="label">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem">
+            <p>$ V_1 = 10 \, [V] $</p>
+            <p>$ R_3 = 16 \, [Ω] $</p>
+            <p>$ R_1 = 12 \, [Ω] $</p>
+            <p>$ R_4 = 18 \, [Ω] $</p>
+            <p>$ R_2 = 14 \, [Ω] $</p>
+            <p>$ R_5 = 20 \, [Ω] $</p>
+          </div>
+        </div>
+      </div>
+      <h3>Solution:</h3>
+      <p>
+        The steps are the same, except that the resistance on the output wire of point A is not included in the voltage divider formula. This is because a voltmeter has
+        infinite resistance, the output voltage is not affected by R5.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <svg viewBox="0 0 42 28" class="flex-mright" style="max-width: 420px">
+          <image x="0" y="0" width="42" height="28" class="image-light" href="/electrotech/img/10Northev-9.svg" />
+          <image x="0" y="0" width="42" height="28" class="image-dark" href="/electrotech/img/10Northev-9-dark.svg" />
+        </svg>
+        <div>
+          <p class="expression" style="margin-bottom: 0.5rem">$ R_{AB} = (R_1 + R_2) \times (R_3 + R_4) + R_5 $</p>
+          <p class="expression">$ R_{AB} = R_{th} = R_n = 34.73 \, [Ω] $</p>
+        </div>
+      </div>
+      <div class="flex flex-center" style="margin: 2rem auto; align-items: center">
+        <svg viewBox="0 0 45 28" class="flex-mright" style="max-width: 450px">
+          <image x="0" y="0" width="45" height="28" class="image-light" href="/electrotech/img/10Northev-10-en.svg" />
+          <image x="0" y="0" width="45" height="28" class="image-dark" href="/electrotech/img/10Northev-10-en-dark.svg" />
+        </svg>
+        <div>
+          <p class="expression" style="margin-bottom: 0.5rem">$ V_{out} = V_1 ⋅ \dfrac{R_3 + R_4}{R_1 + R_2 + R_3 + R_4 } $</p>
+          <p class="expression" style="margin-bottom: 0.5rem">$ V_{out} = V_{th} = 5.667 \, [V] $</p>
+          <p class="expression">$ I_{n} = \dfrac{V_{th}}{R_n} = 0.163 \, [A] $</p>
+        </div>
+      </div>
+      <h3>Results:</h3>
+      <div class="flex" style="align-items: baseline">
+        <p class="expression">$ V_{th} = 5.667 \, [V] $</p>
+        <p class="expression">$ R_{th} = 34.73 \, [Ω] $</p>
+        <p class="expression">$ I_n = 0.163 \, [A] $</p>
+        <p class="expression">$ R_n = 34.73 \, [Ω] $</p>
+      </div>
+    </div>
+
+    <script src="/js/dark.js"></script>
+  </body>
+</html>
