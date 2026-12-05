@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bipolar transistor - Electronics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+    <style>
+      .plus-1 {
+        display: none;
+      }
+
+      .flex-mright.alt {
+        margin-right: 2rem;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Bipolar transistor</h1>
+    <div class="learning-content">
+      <h2>NPN and PNP</h2>
+      <p>
+        A bipolar junction transistor (BJT) is a three-layer semiconductor device. The outputs are named Emitter, Base and Collector, of which the emitter is highly
+        contaminated, the base less so, and the collector moderately contaminated. The aim is to control the conductivity of the semiconductor layers.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <svg viewBox="0 0 39 18" class="flex-mright" style="max-width: 390px">
+          <image x="0" y="0" width="39" height="18" class="image-light" href="/electronics/img/5Biptran-1.svg" />
+          <image x="0" y="0" width="39" height="18" class="image-dark" href="/electronics/img/5Biptran-1-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 22 12" style="max-width: 220px">
+          <image x="0" y="0" width="22" height="12" href="/electronics/img/5Biptran-2.svg" />
+        </svg>
+      </div>
+      <p>
+        The sandwiched semiconductor types can also take the PNP order instead of NPN. These combinations create a component that is the foundation of the modern world. The
+        processor and other elements of computers, so that information technology (smart devices, ADAS...) could not exist without transistors in their current form.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <svg viewBox="0 0 35 17" class="flex-mright" style="max-width: 350px">
+          <image x="0" y="0" width="35" height="17" class="image-light" href="/electronics/img/5Biptran-3.svg" />
+          <image x="0" y="0" width="35" height="17" class="image-dark" href="/electronics/img/5Biptran-3-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 35 17" style="max-width: 350px">
+          <image x="0" y="0" width="35" height="17" class="image-light" href="/electronics/img/5Biptran-4.svg" />
+          <image x="0" y="0" width="35" height="17" class="image-dark" href="/electronics/img/5Biptran-4-dark.svg" />
+        </svg>
+      </div>
+      <h2>Symbols, currents and voltages</h2>
+      <p>
+        There are minimal differences between symbols of the two types. For the currents, Kirchhoff's current law can be applied, and for the voltages, the base-emitter and
+        the collector-emitter voltage are worth inspecting to understand the basic operation of the transistor.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <button onclick="showVoltCurr()" class="flex-mright alt">?</button>
+        <svg viewBox="0 0 24 30" class="flex-mright" style="max-width: 240px">
+          <image x="0" y="0" width="24" height="30" class="image-light" href="/electronics/img/5Biptran-5.svg" />
+          <image x="0" y="0" width="24" height="30" class="image-dark" href="/electronics/img/5Biptran-5-dark.svg" />
+          <image x="0" y="0" width="24" height="30" class="plus-1" href="/electronics/img/5Biptran-5-en-plus.svg" />
+        </svg>
+        <svg viewBox="0 0 24 30" style="max-width: 240px">
+          <image x="0" y="0" width="24" height="30" class="image-light" href="/electronics/img/5Biptran-6.svg" />
+          <image x="0" y="0" width="24" height="30" class="image-dark" href="/electronics/img/5Biptran-6-dark.svg" />
+          <image x="0" y="0" width="24" height="30" class="plus-1" href="/electronics/img/5Biptran-6-en-plus.svg" />
+        </svg>
+      </div>
+      <div class="flex flex-center">
+        <p class="expression" style="padding-top: 1.55rem; padding-bottom: 1.55rem">$ I_E = I_B + I_C $</p>
+        <p class="expression">$ V_{BE} \approx 0.7 [V] $</p>
+      </div>
+      <h2>Common emitter configuration</h2>
+      <p>
+        In this configuration the component is connected to two loops with a power supply in each of them, and they have their junction at the emitter. The resistors are there
+        to limit current. There are two tests to be performed, one to reveal the input and the other to reveal the output characteristics of the NPN transistor.
+      </p>
+      <svg viewBox="0 0 56 30" style="max-width: 560px; margin: 2rem auto">
+        <image x="0" y="0" width="56" height="30" class="image-light" href="/electronics/img/5Biptran-7-en.svg" />
+        <image x="0" y="0" width="56" height="30" class="image-dark" href="/electronics/img/5Biptran-7-en-dark.svg" />
+      </svg>
+      <p>
+        First the base current is measured as a function of the base-emitter voltage. The characteristic is diode-like, which depends slightly on the CE voltage. The next test
+        measures the emitter current as a function of the collector-emitter voltage. This measurement must be performed repeatedly at different base currents to obtain the
+        full characteristics. Three regions can be identified, these are the cut-off region (purple), the saturation region (blue) and the active region. In the cut-off
+        region, V<sub>BE</sub> is so low that no current flows.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <svg viewBox="0 0 45 30" class="flex-mright" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="30" class="image-light" href="/electronics/img/5Biptran-8-en.svg" />
+          <image x="0" y="0" width="45" height="30" class="image-dark" href="/electronics/img/5Biptran-8-en-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 45 30" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="30" class="image-light" href="/electronics/img/5Biptran-9-en.svg" />
+          <image x="0" y="0" width="45" height="30" class="image-dark" href="/electronics/img/5Biptran-9-en-dark.svg" />
+        </svg>
+      </div>
+      <h2>Usage as a switch</h2>
+      <p>
+        The characteristics show that the collector current can be controlled by turning the base current on and off, and the base current can be orders of magnitude smaller,
+        controlling a much larger current than the base current. For the transistor to behave as a switch, it must be used in the saturation region, where the CE voltage is
+        less than the threshold defined by the manufacturer. Also, the ratio of the controlled to the control current should be much less than the maximum gain that can
+        potentially be achieved, since this is when the "switch" is guaranteed to be fully open, acting as a low value resistor.
+      </p>
+      <p class="expression" style="margin-bottom: 0.5rem">$ V_{CE} < V_{CE(sat)} $</p>
+      <p class="expression">$ \dfrac{I_C}{I_B} \ll \beta $</p>
+      <h2>AC amplification</h2>
+      <p>
+        The operation of a transistor should not be thought of as an electric switch, but as a faucet instead, because it does not just have an off or on state. It is like a
+        variable resistor whose current value depends on the base current. Amplifiers can be built from transistors that amplify low amplitude AC signals to higher amplitude,
+        ideally without distortion. The active region is used for this exact purpose. Distortion is when the signal accidentally falls into one of the other two regions.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto">
+        <svg viewBox="0 0 41 21" class="flex-mright" style="max-width: 275px">
+          <image x="0" y="0" width="41" height="21" class="image-light" href="/electronics/img/5Biptran-10.svg" />
+          <image x="0" y="0" width="41" height="21" class="image-dark" href="/electronics/img/5Biptran-10-dark.svg" />
+        </svg>
+        <p class="expression">$ \beta = \dfrac{I_C}{I_B} \approx 50-400$</p>
+      </div>
+    </div>
+
+    <script>
+      let p1 = false;
+      let p2 = false;
+      const showVoltCurr = () => {
+        arr = document.querySelectorAll(".plus-1");
+        arr.forEach((element) => {
+          element.style.display = p1 ? "none" : "block";
+        });
+        p1 = !p1;
+      };
+    </script>
+    <script src="/js/dark.js"></script>
+  </body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Operational amplifier - Electronics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+  </head>
+
+  <body>
+    <h1>Operational amplifier</h1>
+    <div class="learning-content">
+      <h2>Working principle</h2>
+      <p>
+        An OPAMP has two inputs and one output, and two power supply connectors. The component is designed to maintain the same voltage at its inputs because of which it can
+        amplify the signal. It requires a bipolar power supply (dual rail PSU), for example with +15V and -15V rails. It is usually drawn without the power inputs.
+      </p>
+      <svg viewBox="0 0 44 18" style="max-width: 440px; margin: 2rem auto">
+        <image x="0" y="0" width="44" height="18" class="image-light" href="/electronics/img/8Opamp-1-en.svg" />
+        <image x="0" y="0" width="44" height="18" class="image-dark" href="/electronics/img/8Opamp-1-en-dark.svg" />
+      </svg>
+      <p>
+        It is important to note that the OPAMP cannot amplify to a voltage higher than the supply voltage used, which means the output voltage is limited in both directions.
+        If the maximum is reached, the amplifier will distort.
+      </p>
+      <svg viewBox="0 0 36 22" style="max-width: 240px; margin: 2rem auto">
+        <image x="0" y="0" width="36" height="22" class="image-light" href="/electronics/img/8Opamp-2-en.svg" />
+        <image x="0" y="0" width="36" height="22" class="image-dark" href="/electronics/img/8Opamp-2-en-dark.svg" />
+      </svg>
+      <h2>Inverting amplifier</h2>
+      <p>
+        One of the basic operational amplifier circuits is the inverting amplifier. Because the non-inverting leg is connected to ground (0V), the component is trying to
+        establish 0V on the inverting leg, as well. There are two resistors in the circuit that form a voltage divider, and their ratio is the gain. The R<sub>2</sub> resistor
+        is the feedback.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <svg viewBox="0 0 44 25" class="flex-mright" style="max-width: 440px">
+          <image x="0" y="0" width="44" height="25" class="image-light" href="/electronics/img/8Opamp-3-en.svg" />
+          <image x="0" y="0" width="44" height="25" class="image-dark" href="/electronics/img/8Opamp-3-en-dark.svg" />
+        </svg>
+        <p class="expression">$ V_{out} = - \dfrac{R_2}{R_1} ⋅ V_{in} $</p>
+      </div>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <svg viewBox="0 0 45 25" class="flex-mright" style="max-width: 450px">
+          <image x="0" y="0" width="45" height="25" class="image-light" href="/electronics/img/8Opamp-4.svg" />
+          <image x="0" y="0" width="45" height="25" class="image-dark" href="/electronics/img/8Opamp-4-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 46 25" style="max-width: 460px">
+          <image x="0" y="0" width="46" height="25" class="image-light" href="/electronics/img/8Opamp-5.svg" />
+          <image x="0" y="0" width="46" height="25" class="image-dark" href="/electronics/img/8Opamp-5-dark.svg" />
+        </svg>
+      </div>
+      <h2>Non-inverting amplifier</h2>
+      <p>
+        Another basic circuit is the non-inverting amplifier, which is almost identical to the inverting. The amplified output voltage is not opposite to the input voltage
+        anymore, and its formula is also slightly different.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <svg viewBox="0 0 40 21" class="flex-mright" style="max-width: 400px">
+          <image x="0" y="0" width="40" height="21" class="image-light" href="/electronics/img/8Opamp-6-en.svg" />
+          <image x="0" y="0" width="40" height="21" class="image-dark" href="/electronics/img/8Opamp-6-en-dark.svg" />
+        </svg>
+        <p class="expression">$ V_{out} = \left( 1 + \dfrac{R_2}{R_1} \right) ⋅ V_{in} $</p>
+      </div>
+      <h2>Summing amplifier</h2>
+      <p>
+        The inverting circuit is the basis for the summing circuit. It is suitable for digital-to-analog conversion (DACs) using the outputs of a microcontroller with the
+        right ratio of resistors, and many other applications, as well.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <svg viewBox="0 0 44 32" class="flex-mright" style="max-width: 440px">
+          <image x="0" y="0" width="44" height="32" class="image-light" href="/electronics/img/8Opamp-7-en.svg" />
+          <image x="0" y="0" width="44" height="32" class="image-dark" href="/electronics/img/8Opamp-7-en-dark.svg" />
+        </svg>
+        <p class="expression">$ V_{out} = - R_4 ⋅ \left(\dfrac{V_1}{R_1} + \dfrac{V_2}{R_2} + \dfrac{V_3}{R_3} \right) $</p>
+      </div>
+      <h2>Subtractor amplifier</h2>
+      <p>
+        There is a basic circuit for the subtraction operation, too. The formula can be greatly simplified if the value of the R<sub>3</sub> resistor is equal to the value of
+        R<sub>1</sub> and the value of the R<sub>4</sub> is equal to the value of R<sub>2</sub>, the feedback.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <svg viewBox="0 0 44 34" class="flex-mright" style="max-width: 440px">
+          <image x="0" y="0" width="44" height="34" class="image-light" href="/electronics/img/8Opamp-8-en.svg" />
+          <image x="0" y="0" width="44" height="34" class="image-dark" href="/electronics/img/8Opamp-8-en-dark.svg" />
+        </svg>
+        <p class="expression">$ V_{out} = \dfrac{R_1 + R_2}{R_1} ⋅ \dfrac{R_4}{R_3 + R_4} ⋅ V_2 - \dfrac{R_2}{R_1} ⋅ V_1 $</p>
+      </div>
+      <h2>Comparator</h2>
+      <p>
+        The comparator circuit can compare two input signals, which is the basis for the operation of the class D amplifier and the SAR type ADC. Depending on the relation of
+        the inputs, the output voltage will be one of the supply voltages. Its applications build on this idea of detecting if a threshold was crossed.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <svg viewBox="0 0 33 18" class="flex-mright" style="max-width: 330px">
+          <image x="0" y="0" width="33" height="18" class="image-light" href="/electronics/img/8Opamp-9-en.svg" />
+          <image x="0" y="0" width="33" height="18" class="image-dark" href="/electronics/img/8Opamp-9-en-dark.svg" />
+        </svg>
+        <div>
+          <p class="expression" style="margin-bottom: 0.5rem">$ i \! f \, \, V_{ref} > V_{in} \, \, then \, \, V_{out} = V_- $</p>
+          <p class="expression">$ i \! f \, \, V_{ref} < V_{in} \, \, then \, \, V_{out} = V_+ $</p>
+        </div>
+      </div>
+      <h2>Voltage follower (Buffer)</h2>
+      <p>
+        The circuit without a resistor on the feedback follows the input voltage at the output, so the input and output voltages are the same. This may not seem useful at
+        first, but it is an essential element in circuits where a load has to connect to a voltage divider. Since the OPAMP inputs have huge resistance and so its inputs do
+        not actually carry any current, they convey information rather than power. The load is able to have the same voltage as the input and the power is supplied through the
+        OPAMP's power supply connections.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <svg viewBox="0 0 35 17" class="flex-mright" style="max-width: 350px">
+          <image x="0" y="0" width="35" height="17" class="image-light" href="/electronics/img/8Opamp-10-en.svg" />
+          <image x="0" y="0" width="35" height="17" class="image-dark" href="/electronics/img/8Opamp-10-en-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 43 32" style="max-width: 430px">
+          <image x="0" y="0" width="43" height="32" class="image-light" href="/electronics/img/8Opamp-11.svg" />
+          <image x="0" y="0" width="43" height="32" class="image-dark" href="/electronics/img/8Opamp-11-dark.svg" />
+        </svg>
+      </div>
+      <!-- <h2>Integráló kapcsolás</h2>
+      <p>...</p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <button onclick="showVoltCurr()" class="flex-mright alt">?</button>
+        <svg viewBox="0 0 24 30" class="flex-mright" style="max-width: 240px">
+          <image x="0" y="0" width="24" height="30" class="image-light" href="/electronics/img/5Biptran-5.svg" />
+          <image x="0" y="0" width="24" height="30" class="image-dark" href="/electronics/img/5Biptran-5-dark.svg" />
+          <image x="0" y="0" width="24" height="30" class="plus-1" href="/electronics/img/5Biptran-5-plus.svg" />
+        </svg>
+        <svg viewBox="0 0 24 30" style="max-width: 240px">
+          <image x="0" y="0" width="24" height="30" class="image-light" href="/electronics/img/5Biptran-6.svg" />
+          <image x="0" y="0" width="24" height="30" class="image-dark" href="/electronics/img/5Biptran-6-dark.svg" />
+          <image x="0" y="0" width="24" height="30" class="plus-1" href="/electronics/img/5Biptran-6-plus.svg" />
+        </svg>
+      </div>
+      <div class="flex flex-center">
+        <p class="expression" style="padding-top: 1.55rem; padding-bottom: 1.55rem">$ I_E = I_B + I_C $</p>
+        <p class="expression">$ U_{BE} \approx 0.7 [V] $</p>
+      </div> -->
+      <!-- <h2>Deriváló kapcsolás</h2>
+      <p>...</p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <button onclick="showVoltCurr()" class="flex-mright alt">?</button>
+        <svg viewBox="0 0 24 30" class="flex-mright" style="max-width: 240px">
+          <image x="0" y="0" width="24" height="30" class="image-light" href="/electronics/img/5Biptran-5.svg" />
+          <image x="0" y="0" width="24" height="30" class="image-dark" href="/electronics/img/5Biptran-5-dark.svg" />
+          <image x="0" y="0" width="24" height="30" class="plus-1" href="/electronics/img/5Biptran-5-plus.svg" />
+        </svg>
+        <svg viewBox="0 0 24 30" style="max-width: 240px">
+          <image x="0" y="0" width="24" height="30" class="image-light" href="/electronics/img/5Biptran-6.svg" />
+          <image x="0" y="0" width="24" height="30" class="image-dark" href="/electronics/img/5Biptran-6-dark.svg" />
+          <image x="0" y="0" width="24" height="30" class="plus-1" href="/electronics/img/5Biptran-6-plus.svg" />
+        </svg>
+      </div>
+      <div class="flex flex-center">
+        <p class="expression" style="padding-top: 1.55rem; padding-bottom: 1.55rem">$ I_E = I_B + I_C $</p>
+        <p class="expression">$ U_{BE} \approx 0.7 [V] $</p>
+      </div> -->
+    </div>
+
+    <script>
+      let p1 = false;
+      let p2 = false;
+      const showVoltCurr = () => {
+        arr = document.querySelectorAll(".plus-1");
+        arr.forEach((element) => {
+          element.style.display = p1 ? "none" : "block";
+        });
+        p1 = !p1;
+      };
+    </script>
+    <script src="/js/dark.js"></script>
+  </body>
+</html>

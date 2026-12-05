@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amplifier circuits - Electronics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+      MathJax = {
+        options: {
+          enableMenu: false,
+        },
+        tex: {
+          inlineMath: [["$", "$"]],
+        },
+      };
+    </script>
+    <style>
+      .plus-1 {
+        display: none;
+      }
+
+      .flex-mright.alt {
+        margin-right: 2rem;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Amplifier circuits</h1>
+    <div class="learning-content">
+      <h2>Biasing</h2>
+      <p>
+        An amplifier is used to convert a low-amplitude signal into a high-amplitude signal. The input characteristics of the transistor show that the BE voltage has a range
+        where the current varies in a nearly linear fashion. This is where the input signal must be shifted by DC current to control the base of the transistor properly.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <svg viewBox="0 0 41 26" class="flex-mright" style="max-width: 275px">
+          <image x="0" y="0" width="41" height="26" class="image-light" href="/electronics/img/6Amplifiers-1.svg" />
+          <image x="0" y="0" width="41" height="26" class="image-dark" href="/electronics/img/6Amplifiers-1-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 36 30" style="max-width: 240px">
+          <image x="0" y="0" width="36" height="30" class="image-light" href="/electronics/img/6Amplifiers-2-en.svg" />
+          <image x="0" y="0" width="36" height="30" class="image-dark" href="/electronics/img/6Amplifiers-2-en-dark.svg" />
+        </svg>
+      </div>
+      <p>
+        Similarly, the output must be set so that the amplifier always uses the transistor in the active range. If the signal is accidentally saturated or is in the cut-off
+        region, where the transistor is fully open or closed, the information is lost and the amplifier is distorting. The DC component of the output is filtered by a
+        capacitor.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <svg viewBox="0 0 36 30" class="flex-mright" style="max-width: 240px">
+          <image x="0" y="0" width="36" height="30" class="image-light" href="/electronics/img/6Amplifiers-3-en.svg" />
+          <image x="0" y="0" width="36" height="30" class="image-dark" href="/electronics/img/6Amplifiers-3-en-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 41 25" style="max-width: 275px">
+          <image x="0" y="0" width="41" height="25" class="image-light" href="/electronics/img/6Amplifiers-4.svg" />
+          <image x="0" y="0" width="41" height="25" class="image-dark" href="/electronics/img/6Amplifiers-4-dark.svg" />
+        </svg>
+      </div>
+      <h2>Simple amplifier</h2>
+      <p>
+        The advantage of this circuit is that the operating point can be easily adjusted by the base resistor, but an important disadvantage is that this point shifts due to
+        heat. This configuration is not stable, the heating of the transistor leads to distortion. In addition, even identical transistors may not have the same beta.
+      </p>
+      <svg viewBox="0 0 56 30" style="max-width: 560px; margin: 2rem auto">
+        <image x="0" y="0" width="56" height="30" class="image-light" href="/electronics/img/6Amplifiers-5-en.svg" />
+        <image x="0" y="0" width="56" height="30" class="image-dark" href="/electronics/img/6Amplifiers-5-en-dark.svg" />
+      </svg>
+      <h3>Operating point:</h3>
+      <div class="flex" style="margin-bottom: 0.5rem">
+        <p class="expression">$ I_B = \dfrac{V_0 - V_{BE}}{R_B} $</p>
+        <p class="expression">$ I_C = \beta ⋅ \dfrac{V_0 - V_{BE}}{R_B} $</p>
+      </div>
+      <p class="expression">$ V_{CE} = V_0 - I_C ⋅ R_C $</p>
+      <h2>Adding emitter resistance</h2>
+      <p>
+        Building in an emitter resistor increases the stability of the operating point, reducing the dependence on temperature and beta. If the collector current increases due
+        to a rise in temperature, the emitter current and the emitter resistor voltage also increase. However, this increase in the voltage across the emitter resistor reduces
+        the base-emitter voltage, thus weakening the gain, reducing the collector current. The circuit is essentially self-regulating. Similarly, the change in current gain is
+        also compensated in this way.
+      </p>
+      <svg viewBox="0 0 56 30" style="max-width: 560px; margin: 2rem auto">
+        <image x="0" y="0" width="56" height="30" class="image-light" href="/electronics/img/6Amplifiers-6-en.svg" />
+        <image x="0" y="0" width="56" height="30" class="image-dark" href="/electronics/img/6Amplifiers-6-en-dark.svg" />
+      </svg>
+      <h3>Operating point:</h3>
+      <div class="flex" style="margin-bottom: 0.5rem">
+        <p class="expression">$ I_B = \dfrac{V_0 - V_{BE}}{R_B + (1 + \beta ) ⋅ R_E} $</p>
+        <p class="expression">$ I_C = \beta ⋅ \dfrac{V_0 - V_{BE}}{R_B + (1 + \beta ) ⋅ R_E} $</p>
+      </div>
+      <p class="expression">$ V_{CE} = V_0 - I_C ⋅ R_C - (1 + \beta) ⋅ I_B ⋅ R_E $</p>
+      <h2>Adding a voltage divider</h2>
+      <p>
+        By using a voltage divider instead of a single base resistor, the stability of the amplifier is further increased, with the divider adjusting the voltage between base
+        and ground, thus minimising the operating point shift due to variations in transistor parameters. It is important to know that in all of the circuits the output signal
+        is inverted relative to the input, or in other words, the amplifier causes a 180 degree phase shift.
+      </p>
+      <svg viewBox="0 0 56 30" style="max-width: 560px; margin: 2rem auto">
+        <image x="0" y="0" width="56" height="30" class="image-light" href="/electronics/img/6Amplifiers-7-en.svg" />
+        <image x="0" y="0" width="56" height="30" class="image-dark" href="/electronics/img/6Amplifiers-7-en-dark.svg" />
+      </svg>
+      <h3>Operating point (Thevenin):</h3>
+      <div class="flex" style="margin-bottom: 0.5rem">
+        <p class="expression">$ I_B = \dfrac{V_{th} - V_{BE}}{R_{th} + (1 + \beta ) ⋅ R_E} $</p>
+        <p class="expression">$ I_C = \beta ⋅ \dfrac{V_{th} - V_{BE}}{R_{th} + (1 + \beta ) ⋅ R_E} $</p>
+      </div>
+      <p class="expression">$ V_{CE} = V_0 - I_C ⋅ R_C - (1 + \beta) ⋅ I_B ⋅ R_E $</p>
+      <h2>More amplifier circuits</h2>
+      <p>
+        Signals can be amplified using a number of different amplifier types. There are differential amplifiers, class A, class B, class AB and class C amplifiers, all of
+        which have their uses. There is also a class D amplifier, but it works differently from conventional analog solutions. It converts the input signal into a
+        high-frequency square wave using a triangular signal as a reference, amplifies and filters it. It is very efficient.
+      </p>
+    </div>
+
+    <script>
+      let p1 = false;
+      let p2 = false;
+      const showVoltCurr = () => {
+        arr = document.querySelectorAll(".plus-1");
+        arr.forEach((element) => {
+          element.style.display = p1 ? "none" : "block";
+        });
+        p1 = !p1;
+      };
+    </script>
+    <script src="/js/dark.js"></script>
+  </body>
+</html>

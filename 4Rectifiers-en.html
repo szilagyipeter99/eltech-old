@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rectifier circuits - Electronics</title>
+    <link rel="stylesheet" href="/styles/content.css" />
+  </head>
+
+  <body>
+    <h1>Rectifier circuits</h1>
+    <div class="learning-content">
+      <h2>AC-DC conversion</h2>
+      <p>
+        In many cases, it may be necessary to convert AC to DC. The power grid uses AC, but many devices operate on DC, which means a rectification should happen in their
+        circuit. Charging batteries, powering LED lighting and operating microcontrollers, computers and their components all require direct current.
+      </p>
+      <svg viewBox="0 0 90 29" style="max-width: 600px; margin: 2rem auto">
+        <image x="0" y="0" width="90" height="29" class="image-light" href="/electronics/img/4Rectifiers-1-en.svg" />
+        <image x="0" y="0" width="90" height="29" class="image-dark" href="/electronics/img/4Rectifiers-1-en-dark.svg" />
+      </svg>
+      <h2>Half-wave rectifier</h2>
+      <p>
+        By rectifying a sinusoidal signal with a single diode, the diode blocks the current in the negative half-periods and doesn't affect the positive half-periods, except
+        for a loss of about 0.7 [V], meaning the diode "stole" some voltage from the load. This is a rectifier, because the current no longer changes direction.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <svg viewBox="0 0 25 22" class="flex-mright" style="max-width: 250px">
+          <image x="0" y="0" width="25" height="22" class="image-light" href="/electronics/img/4Rectifiers-2-en.svg" />
+          <image x="0" y="0" width="25" height="22" class="image-dark" href="/electronics/img/4Rectifiers-2-en-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 45 23" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="23" class="image-light" href="/electronics/img/4Rectifiers-3-en.svg" />
+          <image x="0" y="0" width="45" height="23" class="image-dark" href="/electronics/img/4Rectifiers-3-en-dark.svg" />
+        </svg>
+      </div>
+      <h2>Full-wave rectifier (Graetz bridge)</h2>
+      <p>
+        Rectification can be done more effectively with the right configuration of 4 diodes. The current is diverted to the load from both directions so that the positive and
+        negative half-periods flow in the same direction. Two diodes are used at a time. In most cases the AC signal is not immediately rectified, but first transformed down,
+        since 5V, 12V, 24V or other lower voltages are usually required instead of 230V.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <svg viewBox="0 0 37 24" class="flex-mright" style="max-width: 370px">
+          <image x="0" y="0" width="37" height="24" class="image-light" href="/electronics/img/4Rectifiers-4-en.svg" />
+          <image x="0" y="0" width="37" height="24" class="image-dark" href="/electronics/img/4Rectifiers-4-en-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 45 23" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="23" class="image-light" href="/electronics/img/4Rectifiers-5-en.svg" />
+          <image x="0" y="0" width="45" height="23" class="image-dark" href="/electronics/img/4Rectifiers-5-en-dark.svg" />
+        </svg>
+      </div>
+      <h2>Center-tapped transformer</h2>
+      <p>
+        Prior to the availability of low-cost semiconductor diodes, center-tapped transformers were used to convert AC to DC, since only two diodes are required for the
+        rectifier. Today this method is less relevant.
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <svg viewBox="0 0 40 20" class="flex-mright" style="max-width: 400px">
+          <image x="0" y="0" width="40" height="20" class="image-light" href="/electronics/img/4Rectifiers-6-en.svg" />
+          <image x="0" y="0" width="40" height="20" class="image-dark" href="/electronics/img/4Rectifiers-6-en-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 45 23" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="23" class="image-light" href="/electronics/img/4Rectifiers-5-en.svg" />
+          <image x="0" y="0" width="45" height="23" class="image-dark" href="/electronics/img/4Rectifiers-5-en-dark.svg" />
+        </svg>
+      </div>
+      <h2>Capacitor as buffer</h2>
+      <p>
+        The output signal will be useful if it has as little fluctuation as possible. A capacitor connected in parallel with the load will charge up every period and discharge
+        when the voltage starts to drop. During this, current flows through the load, making its voltage function more similar to the desired horizontal line
+      </p>
+      <div class="flex flex-center" style="align-items: center; margin: 2rem auto">
+        <svg viewBox="0 0 45 24" class="flex-mright" style="max-width: 450px">
+          <image x="0" y="0" width="45" height="24" class="image-light" href="/electronics/img/4Rectifiers-7-en.svg" />
+          <image x="0" y="0" width="45" height="24" class="image-dark" href="/electronics/img/4Rectifiers-7-en-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 45 23" style="max-width: 300px">
+          <image x="0" y="0" width="45" height="23" class="image-light" href="/electronics/img/4Rectifiers-8-en.svg" />
+          <image x="0" y="0" width="45" height="23" class="image-dark" href="/electronics/img/4Rectifiers-8-en-dark.svg" />
+        </svg>
+      </div>
+      <h2>SMPS</h2>
+      <p>
+        In a linear power supply, the input AC signal is first reduced to the desired voltage by a transformer, and then converted to a stable DC signal by a rectifier and
+        capacitor. The dependence on load and input is reduced by a voltage regulator. A fuse and an on-off switch are also placed in the circuit. The problem with such a
+        simple design is that a very large transformer is required, which increases the size, weight and losses.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto">
+        <svg viewBox="0 0 21 21" style="max-width: 140px">
+          <image x="0" y="0" width="21" height="21" class="image-light" href="/electronics/img/4Rectifiers-9.svg" />
+          <image x="0" y="0" width="21" height="21" class="image-dark" href="/electronics/img/4Rectifiers-9-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 21 21" style="max-width: 140px">
+          <image x="0" y="0" width="21" height="21" class="image-light" href="/electronics/img/4Rectifiers-10.svg" />
+          <image x="0" y="0" width="21" height="21" class="image-dark" href="/electronics/img/4Rectifiers-10-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 21 21" style="max-width: 140px">
+          <image x="0" y="0" width="21" height="21" class="image-light" href="/electronics/img/4Rectifiers-11.svg" />
+          <image x="0" y="0" width="21" height="21" class="image-dark" href="/electronics/img/4Rectifiers-11-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 21 21" style="max-width: 140px">
+          <image x="0" y="0" width="21" height="21" class="image-light" href="/electronics/img/4Rectifiers-12.svg" />
+          <image x="0" y="0" width="21" height="21" class="image-dark" href="/electronics/img/4Rectifiers-12-dark.svg" />
+        </svg>
+      </div>
+      <p>
+        Unlike conventional linear power supplies, SMPS (Switching Mode Power Supply) converts electricity by switching on and off at high frequencies. The rectification
+        occurs immediately after the AC input, followed by the capacitor responsible for smoothing the signal. This high voltage is switched on and off, then a transformer is
+        used to lower the signal. Since the power is transferred through the transformer at very high frequency, the size of it can be a fraction of that of a linear power
+        supply. The output has additional capacitors which perform the usual filtering function.
+      </p>
+      <div class="flex flex-center" style="margin: 2rem auto">
+        <svg viewBox="0 0 21 21" style="max-width: 140px">
+          <image x="0" y="0" width="21" height="21" class="image-light" href="/electronics/img/4Rectifiers-9.svg" />
+          <image x="0" y="0" width="21" height="21" class="image-dark" href="/electronics/img/4Rectifiers-9-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 21 21" style="max-width: 140px">
+          <image x="0" y="0" width="21" height="21" class="image-light" href="/electronics/img/4Rectifiers-13.svg" />
+          <image x="0" y="0" width="21" height="21" class="image-dark" href="/electronics/img/4Rectifiers-13-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 21 21" style="max-width: 140px">
+          <image x="0" y="0" width="21" height="21" class="image-light" href="/electronics/img/4Rectifiers-14.svg" />
+          <image x="0" y="0" width="21" height="21" class="image-dark" href="/electronics/img/4Rectifiers-14-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 21 21" style="max-width: 140px">
+          <image x="0" y="0" width="21" height="21" class="image-light" href="/electronics/img/4Rectifiers-15.svg" />
+          <image x="0" y="0" width="21" height="21" class="image-dark" href="/electronics/img/4Rectifiers-15-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 21 21" style="max-width: 140px">
+          <image x="0" y="0" width="21" height="21" class="image-light" href="/electronics/img/4Rectifiers-16.svg" />
+          <image x="0" y="0" width="21" height="21" class="image-dark" href="/electronics/img/4Rectifiers-16-dark.svg" />
+        </svg>
+        <svg viewBox="0 0 21 21" style="max-width: 140px">
+          <image x="0" y="0" width="21" height="21" class="image-light" href="/electronics/img/4Rectifiers-12.svg" />
+          <image x="0" y="0" width="21" height="21" class="image-dark" href="/electronics/img/4Rectifiers-12-dark.svg" />
+        </svg>
+      </div>
+      <p>
+        Because of their small size, high power and efficiency, almost every gadget in the world uses an SMPS, which also makes them dangerous to take apart without expertise.
+        The high voltage of the capacitor after the rectifier can cause serious injury, such components can retain their charge for years. In more sophisticated solutions,
+        bleed resistors are added parallel to the capacitors to discharge them when the device is off.
+      </p>
+    </div>
+
+    <script src="/js/dark.js"></script>
+  </body>
+</html>
