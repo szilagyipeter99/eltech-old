@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 450 300" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Layer-1" vectornator:layerName="Layer 1">
+<path d="M50 20L50 250L440 250" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 1"/>
+<path d="M40 30L50 20L60 30" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 2"/>
+<path d="M430 240L440 250L430 260" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 3"/>
+<path d="M433.021 293L436.259 293L436.259 271.643L433.021 271.643L433.021 293Z" fill="#d4d4d4" opacity="1" stroke="none" vectornator:layerName="Text 2"/>
+<path d="M11.5752 33L14.0947 33L21.1553 11.6426L17.7275 11.6426L12.8643 27.9023L12.8057 27.9023L7.95703 11.6426L4.5293 11.6426L11.5752 33Z" fill="#d4d4d4" opacity="1" stroke="none" vectornator:layerName="Text 4"/>
+<path d="M23.7344 31.0469C23.7344 32.1172 24.0391 32.8789 24.6484 33.332C25.2266 33.7773 25.9609 34 26.8516 34L27.9414 34L27.9414 31.6914L27.0977 31.6914C26.4883 31.6914 26.1836 31.4141 26.1836 30.8594L26.1836 16.9141L23.7344 16.9141L23.7344 31.0469Z" fill="#d4d4d4" opacity="1" stroke="none" vectornator:layerName="Text 5"/>
+<path d="M50 80L420 80" fill="none" opacity="0.504565" stroke="#ea580c" stroke-dasharray="10.0" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 4"/>
+<path d="M50 80L420 170" fill="none" opacity="1" stroke="#ea580c" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" vectornator:layerName="Curve 5"/>
+</g>
+</svg>

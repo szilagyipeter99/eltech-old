@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 440 300" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Layer-1" vectornator:layerName="Layer 1">
+<path d="M13.0215 33L16.2588 33L16.2588 11.6426L13.0215 11.6426L13.0215 33Z" fill="#000000" opacity="1" stroke="none" vectornator:layerName="Text 8"/>
+<path d="M40 20L40 250L430 250" fill="none" opacity="1" stroke="#000000" stroke-linecap="butt" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 1"/>
+<path d="M30 30L40 20L50 30" fill="none" opacity="1" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 2"/>
+<path d="M420 240L430 250L420 260" fill="none" opacity="1" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 3"/>
+<path d="M40 80L410 80" fill="none" opacity="0.504565" stroke="#65a30d" stroke-dasharray="10.0" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 4"/>
+<path d="M40 80L410 170" fill="none" opacity="1" stroke="#65a30d" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" vectornator:layerName="Curve 5"/>
+<path d="M411.575 293L414.095 293L421.155 271.643L417.728 271.643L412.864 287.902L412.806 287.902L407.957 271.643L404.529 271.643L411.575 293Z" fill="#000000" opacity="1" stroke="none" vectornator:layerName="Text 6"/>
+<path d="M423.734 292.047C423.734 293.117 424.039 293.879 424.648 294.332C425.227 294.777 425.961 295 426.852 295L427.941 295L427.941 292.691L427.098 292.691C426.488 292.691 426.184 292.414 426.184 291.859L426.184 277.914L423.734 277.914L423.734 292.047Z" fill="#000000" opacity="1" stroke="none" vectornator:layerName="Text 7"/>
+</g>
+</svg>

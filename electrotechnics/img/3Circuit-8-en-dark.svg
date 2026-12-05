@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 260 210" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Layer-1" vectornator:layerName="Layer 1">
+<path d="M50 50L50 110" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 1"/>
+<path d="M70 80C70 63.4315 83.4315 50 100 50C116.569 50 130 63.4315 130 80C130 96.5685 116.569 110 100 110C83.4315 110 70 96.5685 70 80Z" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Oval 1"/>
+<path d="M200 50L220 50L220 110L200 110L200 50Z" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Rectangle 1"/>
+<path d="M236.993 72.5283L242.062 72.5283C243.097 72.5283 243.888 72.748 244.435 73.1875C245.128 73.6855 245.484 74.4912 245.504 75.6045C245.504 76.5322 245.206 77.3135 244.61 77.9482C244.005 78.6318 243.097 78.9834 241.886 79.0029L236.993 79.0029L236.993 72.5283ZM233.756 91L236.993 91L236.993 81.874L241.124 81.874L245.533 91L249.386 91L244.435 81.5225C247.149 80.4775 248.526 78.5049 248.565 75.6045C248.507 73.6318 247.799 72.1133 246.441 71.0488C245.318 70.1113 243.868 69.6426 242.091 69.6426L233.756 69.6426L233.756 91Z" fill="#d4d4d4" opacity="1" stroke="none" vectornator:layerName="Text 2"/>
+<path d="M16.6787 92L19.1982 92L26.2588 70.6426L22.8311 70.6426L17.9678 86.9023L17.9092 86.9023L13.0605 70.6426L9.63281 70.6426L16.6787 92Z" fill="#d4d4d4" opacity="1" stroke="none" vectornator:layerName="Text 3"/>
+<path d="M40 90L50 110L60 90" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 2"/>
+<path d="M210 50L210 10L100 10L100 150L210 150L210 110" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 3"/>
+<path d="M230 160L230 170L190 170" fill="none" opacity="1" stroke="#65a30d" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 4"/>
+<path d="M200 160L200 180L180 170L200 160Z" fill="#65a30d" fill-rule="nonzero" opacity="1" stroke="#65a30d" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 5"/>
+<path d="M218.021 203L221.259 203L221.259 181.643L218.021 181.643L218.021 203Z" fill="#65a30d" opacity="1" stroke="none" vectornator:layerName="Text 4"/>
+</g>
+</svg>

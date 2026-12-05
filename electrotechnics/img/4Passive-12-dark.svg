@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 270 220" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Layer-1" vectornator:layerName="Layer 1">
+<path d="M60 80L60 140" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 1"/>
+<path d="M50 120L60 140L70 120" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 2"/>
+<path d="M80 110C80 93.4315 93.4315 80 110 80C126.569 80 140 93.4315 140 110C140 126.569 126.569 140 110 140C93.4315 140 80 126.569 80 110Z" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Oval 1"/>
+<path d="M210 35L230 35L230 95L210 95L210 35Z" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Rectangle 1"/>
+<path d="M220 35L220 10L110 10L110 210L220 210L220 185" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 3"/>
+<path d="M243.756 166L257.394 166L257.394 162.938L246.993 162.938L246.993 144.643L243.756 144.643L243.756 166Z" fill="#d4d4d4" opacity="1" stroke="none" vectornator:layerName="Text 1"/>
+<path d="M245.697 57.5283L250.766 57.5283C251.801 57.5283 252.592 57.748 253.139 58.1875C253.832 58.6855 254.188 59.4912 254.208 60.6045C254.208 61.5322 253.91 62.3135 253.314 62.9482C252.709 63.6318 251.801 63.9834 250.59 64.0029L245.697 64.0029L245.697 57.5283ZM242.46 76L245.697 76L245.697 66.874L249.828 66.874L254.237 76L258.09 76L253.139 66.5225C255.854 65.4775 257.23 63.5049 257.27 60.6045C257.211 58.6318 256.503 57.1133 255.146 56.0488C254.022 55.1113 252.572 54.6426 250.795 54.6426L242.46 54.6426L242.46 76Z" fill="#d4d4d4" opacity="1" stroke="none" vectornator:layerName="Text 2"/>
+<g fill="#d4d4d4" opacity="1" stroke="none" vectornator:layerName="Text 3">
+<path d="M7.06445 113.764C7.08398 116.01 7.82617 117.792 9.29102 119.11C10.7266 120.468 12.5137 121.156 14.6523 121.176C16.8301 121.156 18.6318 120.468 20.0576 119.11C21.4736 117.792 22.2012 116.01 22.2402 113.764L22.2402 99.6426L19.0029 99.6426L19.0029 113.412C18.9834 114.867 18.5732 115.976 17.7725 116.737C16.9521 117.538 15.9121 117.938 14.6523 117.938C13.3926 117.938 12.3623 117.538 11.5615 116.737C10.7412 115.976 10.3213 114.867 10.3018 113.412L10.3018 99.6426L7.06445 99.6426L7.06445 113.764Z"/>
+<path d="M34.2959 114.848C34.2373 117.006 33.2363 118.095 31.293 118.114C29.3398 118.095 28.3438 117.006 28.3047 114.848L28.3047 105.795C28.3438 103.656 29.3398 102.567 31.293 102.528C33.2363 102.567 34.2373 103.656 34.2959 105.795L34.2959 114.848ZM25.2432 115.023C25.2627 116.986 25.8926 118.5 27.1328 119.564C28.2949 120.619 29.6816 121.156 31.293 121.176C32.9531 121.156 34.3643 120.619 35.5264 119.564C36.708 118.5 37.3184 116.986 37.3574 115.023L37.3574 105.604C37.3184 103.632 36.708 102.113 35.5264 101.049C34.3643 99.9941 32.9531 99.4668 31.293 99.4668C29.6816 99.4668 28.2949 99.9941 27.1328 101.049C25.8926 102.113 25.2627 103.632 25.2432 105.604L25.2432 115.023Z"/>
+</g>
+<path d="M220 125L220 95" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 5"/>
+<path d="M220 125C229.828 125 230 140 220 140C230 140 230 155 220 155C230 155 230 170 220 170C230 170 230 185 220 185" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 6"/>
+</g>
+</svg>

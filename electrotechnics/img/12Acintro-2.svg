@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 300 170" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<clipPath id="ArtboardFrame">
+<rect height="170" width="300" x="0" y="0"/>
+</clipPath>
+<g clip-path="url(#ArtboardFrame)" id="Layer-1" vectornator:layerName="Layer 1">
+<path d="M135 50C135 38.9543 143.954 30 155 30C166.046 30 175 38.9543 175 50C175 61.0457 166.046 70 155 70C143.954 70 135 61.0457 135 50Z" fill="#404040" fill-rule="nonzero" opacity="0" stroke="none" vectornator:layerName="Oval 1"/>
+<path d="M155 83L325 83" fill="none" opacity="0" stroke="#ea580c" stroke-dasharray="10.0" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 10"/>
+<path d="M20 12.4017L20 100L290 100" fill="none" opacity="1" stroke="#000000" stroke-linecap="butt" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 1"/>
+<path d="M10 22.4017L20 12.4017L30 22.4017" fill="none" opacity="1" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 2"/>
+<path d="M280 90L290 100L280 110" fill="none" opacity="1" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 3"/>
+<path d="M20 100.478C69.3567 20.1201 90.5096 20.1201 139.866 99.9957C189.223 179.871 210.376 179.871 259.733 100.478C267.479 88.0169 273.834 77.8763 273.834 77.8763" fill="none" opacity="1" stroke="#ea580c" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" vectornator:layerName="Curve 6"/>
+</g>
+</svg>

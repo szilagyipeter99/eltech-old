@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 400 60" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Layer-1" vectornator:layerName="Layer 1">
+<path d="M300 5C300 2.23858 302.239 3.4639e-14 305 3.50233e-14L395 2.6033e-14C397.761 2.57572e-14 400 2.23858 400 5L400 55C400 57.7614 397.761 60 395 60L305 60C302.239 60 300 57.7614 300 55L300 5Z" fill="#a3a3a3" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 2"/>
+<path d="M310 0L390 0L390 60L310 60L310 0Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 1"/>
+<g opacity="1" vectornator:layerName="Group 1">
+<path d="M334.117 22.8799L334.117 41L337.179 41L337.179 19.6426L334.117 19.6426L331.085 21.8545L331.085 25.1064L334.117 22.8799Z" fill="#ffffff" fill-rule="nonzero" opacity="1" stroke="none"/>
+<path d="M350.896 34.8477C350.838 37.0059 349.837 38.0947 347.894 38.1143C345.94 38.0947 344.944 37.0059 344.905 34.8477L344.905 25.7949C344.944 23.6562 345.94 22.5674 347.894 22.5283C349.837 22.5674 350.838 23.6562 350.896 25.7949L350.896 34.8477ZM341.844 35.0234C341.863 36.9863 342.493 38.5 343.733 39.5645C344.896 40.6191 346.282 41.1562 347.894 41.1758C349.554 41.1562 350.965 40.6191 352.127 39.5645C353.309 38.5 353.919 36.9863 353.958 35.0234L353.958 25.6045C353.919 23.6318 353.309 22.1133 352.127 21.0488C350.965 19.9941 349.554 19.4668 347.894 19.4668C346.282 19.4668 344.896 19.9941 343.733 21.0488C342.493 22.1133 341.863 23.6318 341.844 25.6045L341.844 35.0234Z" fill="#ffffff" fill-rule="nonzero" opacity="1" stroke="none"/>
+<path d="M357.595 31.1855L360.48 31.1855C360.842 30.5312 361.252 30.0723 361.711 29.8086C362.17 29.5547 362.678 29.4277 363.234 29.4277C363.859 29.4277 364.382 29.5156 364.802 29.6914C365.222 29.9063 365.539 30.1943 365.754 30.5557C366.154 31.3174 366.345 32.3086 366.325 33.5293C366.325 34.0273 366.315 34.54 366.296 35.0674C366.257 35.6045 366.149 36.1025 365.974 36.5615C365.808 37.0205 365.515 37.3916 365.095 37.6748C364.655 37.9678 364.069 38.1143 363.337 38.1143C361.628 38.0947 360.607 37.2646 360.275 35.624L357.214 35.624C357.507 37.5869 358.264 39.0078 359.484 39.8867C360.686 40.7461 362.009 41.1758 363.454 41.1758C364.528 41.1562 365.456 40.9072 366.237 40.4287C367.038 39.9697 367.648 39.4619 368.068 38.9053C368.547 38.3389 368.889 37.6895 369.094 36.957C369.289 36.2148 369.387 35.1504 369.387 33.7637C369.387 32.8652 369.357 32.1084 369.299 31.4932C369.24 30.8877 369.143 30.375 369.006 29.9551C368.742 29.1836 368.313 28.5049 367.717 27.9189C367.316 27.4795 366.794 27.1084 366.149 26.8057C365.466 26.5322 364.714 26.3857 363.894 26.3662C362.614 26.3662 361.477 26.7568 360.48 27.5381L360.48 22.7041L368.977 22.7041L368.977 19.6426L357.595 19.6426L357.595 31.1855Z" fill="#ffffff" fill-rule="nonzero" opacity="1" stroke="none"/>
+</g>
+<path d="M10 30L60 30" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="8" vectornator:layerName="Curve 1"/>
+<path d="M220 30L270 30" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="8" vectornator:layerName="Curve 2"/>
+<path d="M60 25C70 25 70 0 90 0L100 0C111.046-1.26401e-15 110 10 120 10L120 50C110 50 111.046 60 100 60L90 60C70 60 70 35 60 35L60 25Z" fill="#7dd3fc" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 3"/>
+<path d="M110 10L170 10L170 50L110 50L110 10Z" fill="#7dd3fc" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 5"/>
+<path d="M160 10C170 10 168.954 0 180 0L190 0C210 0 210 25 220 25L220 35C210 35 210 60 190 60L180 60C168.954 60 170 50 160 50L160 10Z" fill="#7dd3fc" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 4"/>
+<path d="M90 0L100 0L100 60L90 60L90 0Z" fill="#ea580c" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 6"/>
+<path d="M180 0L190 0L190 60L180 60L180 0Z" fill="#facc15" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 7"/>
+<path d="M120 10L130 10L130 50L120 50L120 10Z" fill="#dc2626" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 8"/>
+<path d="M140 10L150 10L150 50L140 50L140 10Z" fill="#78350f" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rectangle 9"/>
+</g>
+</svg>

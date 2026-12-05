@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 140 220" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Layer-1" vectornator:layerName="Layer 1">
+<path d="M50 80L50 140" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 1"/>
+<path d="M40 120L50 140L60 120" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 2"/>
+<path d="M40 100L50 80L60 100L40 100Z" fill="none" opacity="0" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 4"/>
+<path d="M70 110C70 93.4315 83.4315 80 100 80C116.569 80 130 93.4315 130 110C130 126.569 116.569 140 100 140C83.4315 140 70 126.569 70 110Z" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Oval 1"/>
+<path d="M100 10L100 210" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 3"/>
+<path d="M18.6787 121L21.1982 121L28.2588 99.6426L24.8311 99.6426L19.9678 115.902L19.9092 115.902L15.0605 99.6426L11.6328 99.6426L18.6787 121Z" fill="#d4d4d4" opacity="1" stroke="none" vectornator:layerName="Text 3"/>
+<path d="M23.0215 123L26.2588 123L26.2588 101.643L23.0215 101.643L23.0215 123Z" fill="#d4d4d4" opacity="0" stroke="none" vectornator:layerName="Text 4"/>
+<path d="M130 110L70 110" fill="none" opacity="0" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 6"/>
+</g>
+</svg>

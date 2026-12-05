@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 350 160" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Layer-1" vectornator:layerName="Layer 1">
+<path d="M100 80C100 63.4315 113.431 50 130 50C146.569 50 160 63.4315 160 80C160 96.5685 146.569 110 130 110C113.431 110 100 96.5685 100 80Z" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Oval 1"/>
+<path d="M130 10L130 50" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 3"/>
+<path d="M130 110L130 150" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 6"/>
+<path d="M130 72L130 58" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 4"/>
+<path d="M123 65L137 65" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 5"/>
+<path d="M123 95L137 95" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 7"/>
+</g>
+<g id="Layer-1-copy" vectornator:layerName="Layer 1 copy">
+<path d="M220 10L220 75" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 3"/>
+<path d="M220 85L220 150" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 6"/>
+<path d="M195 63L195 55.2534L195 49" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 4"/>
+<path d="M188 56L202 56" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 5"/>
+<path d="M188 100L202 100" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 7"/>
+<path d="M190 75L250 75" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 8"/>
+<path d="M205 85L235 85" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" vectornator:layerName="Curve 9"/>
+</g>
+<g id="Layer-1-copy-copy" vectornator:layerName="Layer 1 copy copy">
+<path d="M310 10L310 55" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 3"/>
+<path d="M310 105L310 150" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 6"/>
+<path d="M285 43L285 35.2534L285 29" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 4"/>
+<path d="M278 36L292 36" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 5"/>
+<path d="M278 120L292 120" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 7"/>
+<path d="M280 75L340 75" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 8"/>
+<path d="M295 85L325 85" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" vectornator:layerName="Curve 9"/>
+<path d="M280 55L340 55" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 12"/>
+<path d="M295 65L325 65" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" vectornator:layerName="Curve 13"/>
+<path d="M280 95L340 95" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 10"/>
+<path d="M295 105L325 105" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" vectornator:layerName="Curve 11"/>
+</g>
+<g id="Layer-1-copy_2" vectornator:layerName="Layer 1 copy">
+<path d="M10 80C10 63.4315 23.4315 50 40 50C56.5685 50 70 63.4315 70 80C70 96.5685 56.5685 110 40 110C23.4315 110 10 96.5685 10 80Z" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Oval 1"/>
+<path d="M40 10L40 150" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 3"/>
+<path d="M65 52L65 38" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 4"/>
+<path d="M58 45L72 45" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 5"/>
+</g>
+</svg>

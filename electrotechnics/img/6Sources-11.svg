@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 440 300" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Layer-1" vectornator:layerName="Layer 1">
+<path d="M13.0215 33L16.2588 33L16.2588 11.6426L13.0215 11.6426L13.0215 33Z" fill="#000000" opacity="1" stroke="none" vectornator:layerName="Text 8"/>
+<path d="M40 20L40 250L430 250" fill="none" opacity="1" stroke="#000000" stroke-linecap="butt" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 1"/>
+<path d="M30 30L40 20L50 30" fill="none" opacity="1" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 2"/>
+<path d="M420 240L430 250L420 260" fill="none" opacity="1" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 3"/>
+<path d="M40 80L410 80" fill="none" opacity="0.504565" stroke="#65a30d" stroke-dasharray="10.0" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 4"/>
+<path d="M40 80L410 170" fill="none" opacity="1" stroke="#65a30d" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" vectornator:layerName="Curve 5"/>
+<path d="M404.36 285.764C404.38 288.01 405.122 289.792 406.587 291.11C408.022 292.468 409.81 293.156 411.948 293.176C414.126 293.156 415.928 292.468 417.354 291.11C418.77 289.792 419.497 288.01 419.536 285.764L419.536 271.643L416.299 271.643L416.299 285.412C416.279 286.867 415.869 287.976 415.068 288.737C414.248 289.538 413.208 289.938 411.948 289.938C410.688 289.938 409.658 289.538 408.857 288.737C408.037 287.976 407.617 286.867 407.598 285.412L407.598 271.643L404.36 271.643L404.36 285.764Z" fill="#000000" opacity="1" stroke="none" vectornator:layerName="Text 6"/>
+<path d="M423.875 282.836L422.656 282.836L422.656 284.699L423.875 284.699L423.875 292C423.875 292.961 424.156 293.695 424.719 294.203C425.266 294.734 425.969 295 426.828 295L428.105 295L428.105 292.691L427.191 292.691C426.598 292.707 426.309 292.406 426.324 291.789L426.324 284.699L428.105 284.699L428.105 282.836L426.324 282.836L426.324 279.133L423.875 279.133L423.875 282.836Z" fill="#000000" opacity="1" stroke="none" vectornator:layerName="Text 7"/>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 280 240" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Layer-1" vectornator:layerName="Layer 1">
+<path d="M170 80L170 180L0 180L0 80L170 80Z" fill="#d4d4d4" fill-rule="nonzero" opacity="0.04" stroke="none" vectornator:layerName="Rectangle 2"/>
+<path d="M70 100L70 160" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 1"/>
+<path d="M60 140L70 160L80 140" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 2"/>
+<path d="M90 130C90 113.431 103.431 100 120 100C136.569 100 150 113.431 150 130C150 146.569 136.569 160 120 160C103.431 160 90 146.569 90 130Z" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Oval 1"/>
+<path d="M220 100L240 100L240 160L220 160L220 100Z" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Rectangle 1"/>
+<path d="M230 100L230 30L120 30L120 230L230 230L230 160" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 3"/>
+<g fill="#d4d4d4" opacity="1" stroke="none" vectornator:layerName="Text 2">
+<path d="M256.993 122.528L262.062 122.528C263.097 122.528 263.888 122.748 264.435 123.188C265.128 123.686 265.484 124.491 265.504 125.604C265.504 126.532 265.206 127.313 264.61 127.948C264.005 128.632 263.097 128.983 261.886 129.003L256.993 129.003L256.993 122.528ZM253.756 141L256.993 141L256.993 131.874L261.124 131.874L265.533 141L269.386 141L264.435 131.522C267.149 130.478 268.526 128.505 268.565 125.604C268.507 123.632 267.799 122.113 266.441 121.049C265.318 120.111 263.868 119.643 262.091 119.643L253.756 119.643L253.756 141Z"/>
+<path d="M271.773 137.309C271.773 138.646 272.154 139.599 272.916 140.165C273.639 140.722 274.557 141 275.67 141L277.032 141L277.032 138.114L275.978 138.114C275.216 138.114 274.835 137.768 274.835 137.074L274.835 119.643L271.773 119.643L271.773 137.309Z"/>
+</g>
+<g fill="#d4d4d4" opacity="1" stroke="none" vectornator:layerName="Text 3">
+<path d="M22.2793 141L24.7988 141L31.8594 119.643L28.4316 119.643L23.5684 135.902L23.5098 135.902L18.6611 119.643L15.2334 119.643L22.2793 141Z"/>
+<path d="M42.084 134.848C42.0254 137.006 41.0244 138.095 39.0811 138.114C37.1279 138.095 36.1318 137.006 36.0928 134.848L36.0928 125.795C36.1318 123.656 37.1279 122.567 39.0811 122.528C41.0244 122.567 42.0254 123.656 42.084 125.795L42.084 134.848ZM33.0312 135.023C33.0508 136.986 33.6807 138.5 34.9209 139.564C36.083 140.619 37.4697 141.156 39.0811 141.176C40.7412 141.156 42.1523 140.619 43.3145 139.564C44.4961 138.5 45.1064 136.986 45.1455 135.023L45.1455 125.604C45.1064 123.632 44.4961 122.113 43.3145 121.049C42.1523 119.994 40.7412 119.467 39.0811 119.467C37.4697 119.467 36.083 119.994 34.9209 121.049C33.6807 122.113 33.0508 123.632 33.0312 125.604L33.0312 135.023Z"/>
+</g>
+<path d="M240 10L250 10L250 50" fill="none" opacity="1" stroke="#65a30d" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 4"/>
+<path d="M240 40L260 40L250 60L240 40Z" fill="#65a30d" fill-rule="nonzero" opacity="1" stroke="#65a30d" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 5"/>
+<path d="M263.756 28L266.993 28L266.993 6.64258L263.756 6.64258L263.756 28Z" fill="#65a30d" opacity="1" stroke="none" vectornator:layerName="Text 4"/>
+</g>
+</svg>

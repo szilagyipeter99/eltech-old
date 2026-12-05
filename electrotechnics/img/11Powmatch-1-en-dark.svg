@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 450 290" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Layer-1" vectornator:layerName="Layer 1">
+<path d="M50 10L50 240L440 240" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 1"/>
+<path d="M40 20L50 10L60 20" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 2"/>
+<path d="M430 230L440 240L430 250" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 3"/>
+<path d="M416.993 264.528L422.062 264.528C423.097 264.528 423.888 264.748 424.435 265.188C425.128 265.686 425.484 266.491 425.504 267.604C425.504 268.532 425.206 269.313 424.61 269.948C424.005 270.632 423.097 270.983 421.886 271.003L416.993 271.003L416.993 264.528ZM413.756 283L416.993 283L416.993 273.874L421.124 273.874L425.533 283L429.386 283L424.435 273.522C427.149 272.478 428.526 270.505 428.565 267.604C428.507 265.632 427.799 264.113 426.441 263.049C425.318 262.111 423.868 261.643 422.091 261.643L413.756 261.643L413.756 283Z" fill="#d4d4d4" opacity="1" stroke="none" vectornator:layerName="Text 2"/>
+<path d="M6.36426 7.79492L9.42578 7.79492L9.42578 16.9941C9.42578 18.0391 9.70654 18.8203 10.2681 19.3379C10.8296 19.8555 11.5596 20.1143 12.458 20.1143C13.3174 20.1143 14.0327 19.8311 14.604 19.2646C15.1753 18.6982 15.4609 17.8926 15.4609 16.8477L15.4609 7.79492L18.5225 7.79492L18.5225 23L15.4609 23L15.4609 21.4766C14.875 22.0918 14.2378 22.5288 13.5493 22.7876C12.8608 23.0464 12.165 23.1758 11.4619 23.1758C10.7295 23.1758 10.0508 23.0049 9.42578 22.6631L9.42578 29.1523L6.36426 29.1523L6.36426 7.79492Z" fill="#d4d4d4" opacity="1" stroke="none" vectornator:layerName="Text 4"/>
+<path d="M50 240C50 240 107.5 152.5 200 110C292.5 67.5 420 70 420 70" fill="none" opacity="1" stroke="#0284c7" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" vectornator:layerName="Curve 4"/>
+<path d="M23.4141 22.0469C23.4141 23.1172 23.7187 23.8789 24.3281 24.332C24.9063 24.7773 25.6406 25 26.5312 25L27.6211 25L27.6211 22.6914L26.7773 22.6914C26.168 22.6914 25.8633 22.4141 25.8633 21.8594L25.8633 7.91406L23.4141 7.91406L23.4141 22.0469Z" fill="#d4d4d4" opacity="1" stroke="none" vectornator:layerName="Text 5"/>
+<path d="M433.082 282.047C433.082 283.117 433.387 283.879 433.996 284.332C434.574 284.777 435.309 285 436.199 285L437.289 285L437.289 282.691L436.445 282.691C435.836 282.691 435.531 282.414 435.531 281.859L435.531 267.914L433.082 267.914L433.082 282.047Z" fill="#d4d4d4" opacity="1" stroke="none" vectornator:layerName="Text 6"/>
+</g>
+</svg>

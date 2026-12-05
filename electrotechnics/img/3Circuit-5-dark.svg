@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 100 40" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Layer-1" vectornator:layerName="Layer 1">
+<path d="M20 10L80 10L80 30L20 30L20 10Z" fill="none" opacity="0" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Rectangle 1"/>
+<path d="M90 20L10 20" fill="none" opacity="0" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 1"/>
+<path d="M35 20L10 20" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 2"/>
+<path d="M90 20L65 20" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 3"/>
+<path d="M35 20C35 11.7157 41.7157 5 50 5C58.2843 5 65 11.7157 65 20C65 28.2843 58.2843 35 50 35C41.7157 35 35 28.2843 35 20Z" fill="none" opacity="1" stroke="#d4d4d4" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Oval 1"/>
+<path d="M47.6802 21.3828L50.1528 13.918L50.1997 13.918L52.6724 21.3828L47.6802 21.3828ZM54.7349 27.5L57.4653 27.5L51.2544 10.4141L49.0864 10.4141L42.8755 27.5L45.6177 27.5L46.9302 23.6797L53.4106 23.6797L54.7349 27.5Z" fill="#d4d4d4" opacity="0" stroke="none" vectornator:layerName="Text 2"/>
+<path d="M49.0148 28.6763L51.0305 28.6763L56.6789 11.5904L53.9367 11.5904L50.0461 24.5982L49.9992 24.5982L46.1203 11.5904L43.3781 11.5904L49.0148 28.6763Z" fill="#d4d4d4" opacity="1" stroke="none" vectornator:layerName="Text 3"/>
+</g>
+</svg>

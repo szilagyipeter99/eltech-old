@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 450 300" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Layer-1" vectornator:layerName="Layer 1">
+<path d="M50 20L50 250L440 250" fill="none" opacity="1" stroke="#000000" stroke-linecap="butt" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 1"/>
+<path d="M40 30L50 20L60 30" fill="none" opacity="1" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 2"/>
+<path d="M430 240L440 250L430 260" fill="none" opacity="1" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" vectornator:layerName="Curve 3"/>
+<path d="M433.021 293L436.259 293L436.259 271.643L433.021 271.643L433.021 293Z" fill="#000000" opacity="1" stroke="none" vectornator:layerName="Text 2"/>
+<path d="M4.36035 25.7637C4.37988 28.0098 5.12207 29.792 6.58691 31.1104C8.02246 32.4678 9.80957 33.1562 11.9482 33.1758C14.126 33.1562 15.9277 32.4678 17.3535 31.1104C18.7695 29.792 19.4971 28.0098 19.5361 25.7637L19.5361 11.6426L16.2988 11.6426L16.2988 25.4121C16.2793 26.8672 15.8691 27.9756 15.0684 28.7373C14.248 29.5381 13.208 29.9385 11.9482 29.9385C10.6885 29.9385 9.6582 29.5381 8.85742 28.7373C8.03711 27.9756 7.61719 26.8672 7.59766 25.4121L7.59766 11.6426L4.36035 11.6426L4.36035 25.7637Z" fill="#000000" opacity="1" stroke="none" vectornator:layerName="Text 4"/>
+<path d="M23.875 22.8359L22.6562 22.8359L22.6562 24.6992L23.875 24.6992L23.875 32C23.875 32.9609 24.1562 33.6953 24.7188 34.2031C25.2656 34.7344 25.9687 35 26.8281 35L28.1055 35L28.1055 32.6914L27.1914 32.6914C26.5977 32.707 26.3086 32.4063 26.3242 31.7891L26.3242 24.6992L28.1055 24.6992L28.1055 22.8359L26.3242 22.8359L26.3242 19.1328L23.875 19.1328L23.875 22.8359Z" fill="#000000" opacity="1" stroke="none" vectornator:layerName="Text 5"/>
+<path d="M50 80L420 80" fill="none" opacity="0.504565" stroke="#ea580c" stroke-dasharray="10.0" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vectornator:layerName="Curve 4"/>
+<path d="M50 80L420 170" fill="none" opacity="1" stroke="#ea580c" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" vectornator:layerName="Curve 5"/>
+</g>
+</svg>
